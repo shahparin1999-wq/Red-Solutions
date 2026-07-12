@@ -1,74 +1,507 @@
 <!DOCTYPE html>
 <html lang="en"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Pump Products and Components | RED Systems</title>
-<meta name="description" content="Pumps, mechanical seals, motors, couplings, baseplates, control panels, VFDs, and replacement parts for pump applications.">
+<title>Industrial Pump Products, Motors, Seals and Rotating Equipment | RED Systems</title>
+<meta name="description" content="RED Systems supplies centrifugal pumps, AODD pumps, progressive cavity pumps, motors, gearboxes, mechanical seals, blowers, valves, heat exchangers, and industrial rotating equipment across Ontario.">
 <link rel="canonical" href="https://www.redsystems.ca/products.html">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
+<style>
+.prod-category{margin-bottom:56px}
+.prod-category-header{display:flex;align-items:center;gap:16px;margin-bottom:20px;padding-bottom:12px;border-bottom:2px solid var(--border-l)}
+.prod-category-header h2{font-size:26px;font-weight:800;text-transform:uppercase;color:var(--black);margin:0}
+.prod-category-num{font-size:12px;font-weight:700;color:var(--red);letter-spacing:0.12em;text-transform:uppercase;flex-shrink:0;font-family:'Barlow Condensed',sans-serif}
+.prod-cards-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border-l)}
+.prod-cards-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border-l)}
+.prod-card{background:var(--white);padding:18px 16px 16px;border-top:3px solid var(--red)}
+.prod-card h3{font-family:'Barlow Condensed',sans-serif;font-size:16px;font-weight:700;text-transform:uppercase;color:var(--black);margin-bottom:6px}
+.prod-card p{font-size:13px;color:#555;line-height:1.55;margin-bottom:10px}
+.prod-card-tags{display:flex;flex-wrap:wrap;gap:3px}
+.prod-card-tag{background:var(--light);padding:2px 8px;font-size:10px;color:#666}
+.prod-card a{display:inline-block;margin-top:10px;font-size:11px;font-weight:600;color:var(--red);letter-spacing:0.06em;text-transform:uppercase;text-decoration:none}
+.prod-card a::after{content:' \2192'}
+.prod-intro{font-size:14px;color:#555;line-height:1.65;max-width:680px;margin-bottom:20px}
+@media(max-width:900px){.prod-cards-4{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.prod-cards-4,.prod-cards-3{grid-template-columns:1fr}}
+</style>
 </head><body>
-
 <nav>
   <a href="index.html" class="nav-logo"><span>RED</span> SYSTEMS</a>
   <ul class="nav-links">
-    <li><a href="pump-repair.html">Services</a></li><li><a href="products.html" class="active">Products</a></li>
-    <li><a href="industries.html">Industries</a></li><li><a href="service-areas.html">Service Areas</a></li>
-    <li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li>
+    <li class="has-dropdown"><a href="pump-repair.html">Services</a>
+      <div class="nav-dropdown">
+        <span class="dropdown-section">Pump &amp; Mechanical</span>
+        <a href="pump-repair.html">Pump Repair &amp; Rebuilds</a>
+        <a href="pump-distribution.html">Pump Distribution</a>
+        <a href="field-service.html">Field Service</a>
+        <a href="mechanical-services.html">Mechanical Services</a>
+        <span class="dropdown-section">Divisions</span>
+        <a href="fabrication.html">Fabrication Division</a>
+        <a href="controls.html">Controls Division</a>
+      </div>
+    </li>
+    <li><a href="products.html" class="active">Products</a></li>
+    <li><a href="industries.html">Industries</a></li>
+    <li><a href="service-areas.html">Service Areas</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
   </ul>
   <a href="request-a-quote.html" class="nav-cta">Request a Quote</a>
   <button class="nav-toggle" aria-label="Menu">&#9776;</button>
 </nav>
 <div class="breadcrumb"><a href="index.html">Home</a><span class="sep">&rsaquo;</span><span class="current">Products</span></div>
-
 <div class="page-hero">
-  <div class="page-hero-inner" style="max-width:700px">
+  <div class="page-hero-inner" style="max-width:760px">
     <div class="page-eyebrow">Products &amp; Equipment</div>
-    <h1>Pump Products and Components</h1>
-    <p class="page-hero-sub">RED Systems supplies centrifugal pumps, process pumps, mechanical seals, motors, couplings, baseplates, control panels, VFDs, and replacement parts for industrial, municipal, and commercial applications across Ontario.</p>
-    <a href="request-a-quote.html" class="btn-primary">Request a Quote</a>
+    <h1>Industrial Pumps, Motors, Seals and Rotating Equipment</h1>
+    <p class="page-hero-sub">RED Systems supplies pumps of every type, motors, gearboxes, blowers, mechanical seals, valves, heat exchangers, filters, pulsation dampeners, and machining tools for manufacturing, municipal, process, and commercial applications across Ontario.</p>
+    <div class="hero-btns">
+      <a href="request-a-quote.html" class="btn-primary">Request a Quote</a>
+      <a href="contact.html" class="btn-outline-dark">Talk to Sales</a>
+    </div>
   </div>
 </div>
-
 <div class="section-wrap">
-  <div class="section-label">Pump Products</div>
-  <h2 class="section-title">Pumps RED Systems Supplies</h2>
-  <div class="product-cards">
-    <div class="product-card"><h3>Centrifugal Pumps</h3><p>General purpose and heavy-duty centrifugal pumps for water, process, industrial, and municipal applications.</p><div class="product-card-tags"><span class="product-card-tag">End Suction</span><span class="product-card-tag">Close Coupled</span><span class="product-card-tag">Frame Mounted</span></div><a href="request-a-quote.html" class="product-card-link">Request a Quote</a></div>
-    <div class="product-card"><h3>ANSI Process Pumps</h3><p>ANSI B73.1 compliant centrifugal pumps for chemical, industrial, and process applications. Interchangeable dimensions.</p><div class="product-card-tags"><span class="product-card-tag">ANSI B73.1</span><span class="product-card-tag">Chemical Duty</span></div><a href="request-a-quote.html" class="product-card-link">Request a Quote</a></div>
-    <div class="product-card"><h3>Self Priming Pumps</h3><p>Self priming centrifugal pumps for applications where suction lift is required or where the pump runs dry intermittently.</p><div class="product-card-tags"><span class="product-card-tag">Suction Lift</span><span class="product-card-tag">Solids Handling</span></div><a href="request-a-quote.html" class="product-card-link">Request a Quote</a></div>
-    <div class="product-card"><h3>Split Case Pumps</h3><p>Horizontal split case pumps for high flow, low head applications in water distribution, fire protection, and HVAC.</p><div class="product-card-tags"><span class="product-card-tag">High Flow</span><span class="product-card-tag">Double Suction</span></div><a href="request-a-quote.html" class="product-card-link">Request a Quote</a></div>
-    <div class="product-card"><h3>Vertical Pumps</h3><p>Vertical turbine, column, and inline pumps for sump, wet well, tank, and pit installations.</p><div class="product-card-tags"><span class="product-card-tag">Vertical Turbine</span><span class="product-card-tag">Inline</span></div><a href="request-a-quote.html" class="product-card-link">Request a Quote</a></div>
-    <div class="product-card"><h3>End Suction Pumps</h3><p>Standard end suction centrifugal pumps for general industrial, commercial, and municipal applications.</p><div class="product-card-tags"><span class="product-card-tag">General Purpose</span></div><a href="request-a-quote.html" class="product-card-link">Request a Quote</a></div>
-    <div class="product-card"><h3>Submersible Pumps</h3><p>Submersible centrifugal and sewage pumps for wet well, drainage, dewatering, and municipal applications.</p><div class="product-card-tags"><span class="product-card-tag">Drainage</span><span class="product-card-tag">Sewage</span></div><a href="request-a-quote.html" class="product-card-link">Request a Quote</a></div>
-    <div class="product-card"><h3>Booster Pump Packages</h3><p>Pre-engineered and custom booster pump systems with pump, motor, baseplate, coupling, and control panel.</p><div class="product-card-tags"><span class="product-card-tag">Pressure Boosting</span></div><a href="request-a-quote.html" class="product-card-link">Request a Quote</a></div>
+<div class="prod-category">
+  <div class="prod-category-header"><span class="prod-category-num">01</span><h2>Pumps</h2></div>
+  <p class="prod-intro">RED Systems supplies centrifugal pumps, process pumps, and positive displacement pumps for water, wastewater, chemical, food, HVAC, and general industrial applications across Ontario.</p>
+  <div class="prod-cards-4">
+  <div class="prod-card">
+    <h3>Centrifugal Pumps</h3>
+    <p>End suction, close coupled, and frame-mounted centrifugal pumps for water, process, and general industrial service.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">End Suction</span><span class="prod-card-tag">Frame Mounted</span><span class="prod-card-tag">Close Coupled</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+  <div class="prod-card">
+    <h3>ANSI Process Pumps</h3>
+    <p>ANSI B73.1 standard centrifugal pumps for chemical, industrial, and process applications. Interchangeable dimensions across manufacturers.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">ANSI B73.1</span><span class="prod-card-tag">Chemical Duty</span><span class="prod-card-tag">Interchangeable</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+  <div class="prod-card">
+    <h3>Self Priming Pumps</h3>
+    <p>Self priming centrifugal pumps for suction lift applications, solids handling, and intermittent dry-run service.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">Suction Lift</span><span class="prod-card-tag">Solids Handling</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+  <div class="prod-card">
+    <h3>Split Case Pumps</h3>
+    <p>Horizontal split case double suction pumps for high flow, low head water distribution, fire protection, and HVAC.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">High Flow</span><span class="prod-card-tag">Double Suction</span><span class="prod-card-tag">Fire Protection</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+  <div class="prod-card">
+    <h3>Vertical Pumps</h3>
+    <p>Vertical turbine, column, and inline pumps for sump, wet well, tank, and pit installations.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">Vertical Turbine</span><span class="prod-card-tag">Inline</span><span class="prod-card-tag">Wet Well</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+  <div class="prod-card">
+    <h3>Submersible Pumps</h3>
+    <p>Submersible centrifugal and sewage pumps for wet well, drainage, dewatering, and municipal lift station applications.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">Drainage</span><span class="prod-card-tag">Sewage</span><span class="prod-card-tag">Dewatering</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+  <div class="prod-card">
+    <h3>AODD Pumps</h3>
+    <p>Air-operated double diaphragm pumps for chemical transfer, viscous fluids, abrasive slurries, and applications requiring dry-run capability.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">Air Operated</span><span class="prod-card-tag">Diaphragm</span><span class="prod-card-tag">Chemical Transfer</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+  <div class="prod-card">
+    <h3>Progressive Cavity Pumps</h3>
+    <p>Progressive cavity (PC) pumps for viscous fluids, sludge, slurry, and shear-sensitive fluid transfer in process and wastewater applications.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">Viscous Fluids</span><span class="prod-card-tag">Sludge</span><span class="prod-card-tag">Low Shear</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+  <div class="prod-card">
+    <h3>Peristaltic Pumps</h3>
+    <p>Hose and tube peristaltic pumps for chemical dosing, slurry transfer, and applications requiring no seal and low maintenance.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">Hose Pump</span><span class="prod-card-tag">Chemical Dosing</span><span class="prod-card-tag">Seal-Free</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+  <div class="prod-card">
+    <h3>Lobe Pumps</h3>
+    <p>Rotary lobe pumps for hygienic, food, beverage, and sanitary applications requiring gentle product handling and CIP capability.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">Rotary Lobe</span><span class="prod-card-tag">Sanitary</span><span class="prod-card-tag">CIP Compatible</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+  <div class="prod-card">
+    <h3>Hygienic &amp; Sanitary Pumps</h3>
+    <p>Sanitary centrifugal, lobe, and peristaltic pumps built to 3-A and EHEDG standards for food, beverage, dairy, and pharmaceutical applications.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">3-A Certified</span><span class="prod-card-tag">EHEDG</span><span class="prod-card-tag">Dairy / Pharma</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+  <div class="prod-card">
+    <h3>Food Process Pumps</h3>
+    <p>Pumps designed for food-grade fluid handling including sauces, oils, beverages, and viscous food products requiring hygienic construction and FDA-compliant materials.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">Food Grade</span><span class="prod-card-tag">FDA Compliant</span><span class="prod-card-tag">Viscous</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+  <div class="prod-card">
+    <h3>Booster Pump Packages</h3>
+    <p>Pre-engineered pressure booster packages with pump, motor, baseplate, controls, and piping &mdash; ready to install.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">Packaged</span><span class="prod-card-tag">Pressure Boost</span><span class="prod-card-tag">Multi-Pump</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
   </div>
 </div>
 
-<div class="section-wrap light">
-  <div class="section-label">Components &amp; Parts</div>
-  <h2 class="section-title">Parts and Components RED Systems Supplies</h2>
-  <div class="product-cards">
-    <div class="product-card"><h3>Pump Parts</h3><p>Wear rings, impellers, casings, throat bushings, gaskets, and replacement components for pump rebuilds and repairs.</p><a href="request-a-quote.html" class="product-card-link">Request a Quote</a></div>
-    <div class="product-card"><h3>Mechanical Seals</h3><p>Single, double, and cartridge mechanical seals for centrifugal and process pump applications.</p><a href="request-a-quote.html" class="product-card-link">Request a Quote</a></div>
-    <div class="product-card"><h3>Electric Motors</h3><p>TEFC, open drip, vertical hollow shaft, and explosion-proof motors matched to pump frame and application requirements.</p><a href="request-a-quote.html" class="product-card-link">Request a Quote</a></div>
-    <div class="product-card"><h3>Couplings</h3><p>Jaw, grid, disc, and flexible element couplings for pump-to-motor power transmission.</p><a href="request-a-quote.html" class="product-card-link">Request a Quote</a></div>
-    <div class="product-card"><h3>Baseplates</h3><p>Fabricated and cast baseplates for pump and motor mounting, sized to application and footprint requirements.</p><a href="request-a-quote.html" class="product-card-link">Request a Quote</a></div>
-    <div class="product-card"><h3>Control Panels &amp; VFDs</h3><p>Pump control panels and variable frequency drives for motor control, soft starting, and pressure-based operation.</p><a href="request-a-quote.html" class="product-card-link">Request a Quote</a></div>
+</div>
+
+<div class="prod-category">
+  <div class="prod-category-header"><span class="prod-category-num">02</span><h2>Blowers</h2></div>
+  <p class="prod-intro">Industrial blowers for aeration, pneumatic conveying, wastewater treatment, and process air applications.</p>
+  <div class="prod-cards-4">
+  <div class="prod-card">
+    <h3>Rotary Lobe Blowers</h3>
+    <p>Positive displacement rotary lobe blowers for aeration, vacuum, pressure, and pneumatic conveying applications.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">Positive Displacement</span><span class="prod-card-tag">Aeration</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+  <div class="prod-card">
+    <h3>Regenerative Blowers</h3>
+    <p>Side channel and regenerative blowers for low-pressure, high-flow air and gas handling in water treatment and process applications.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">Side Channel</span><span class="prod-card-tag">Low Pressure</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+  <div class="prod-card">
+    <h3>Centrifugal Blowers</h3>
+    <p>Single and multistage centrifugal blowers for high-flow, medium-pressure air supply in industrial and process applications.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">High Flow</span><span class="prod-card-tag">Multistage</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+  <div class="prod-card">
+    <h3>Screw Blowers</h3>
+    <p>Oil-free screw blowers for efficient, low-noise compressed air and process gas applications with variable flow requirements.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">Oil-Free</span><span class="prod-card-tag">VFD Compatible</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
   </div>
 </div>
+
+</div>
+
+<div class="prod-category">
+  <div class="prod-category-header"><span class="prod-category-num">03</span><h2>Motors &amp; Gearboxes</h2></div>
+  <p class="prod-intro">Electric motors and gearboxes for pump drive, industrial machinery, and rotating equipment applications.</p>
+  <div class="prod-cards-4">
+  <div class="prod-card">
+    <h3>TEFC Motors</h3>
+    <p>Totally enclosed fan-cooled motors for general industrial, pump drive, and outdoor applications. NEMA and IEC frame sizes.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">NEMA</span><span class="prod-card-tag">TEFC</span><span class="prod-card-tag">IE3</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+  <div class="prod-card">
+    <h3>Explosion-Proof Motors</h3>
+    <p>CSA-certified explosion-proof motors for hazardous locations, chemical processing, and classified area installations.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">CSA Certified</span><span class="prod-card-tag">Hazardous Location</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+  <div class="prod-card">
+    <h3>Vertical Hollow Shaft Motors</h3>
+    <p>Vertical hollow shaft (VHS) motors for vertical turbine pump drives and deep well pump applications.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">Vertical Turbine</span><span class="prod-card-tag">Deep Well</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+  <div class="prod-card">
+    <h3>Premium Efficient Motors</h3>
+    <p>IE3 and NEMA Premium efficiency motors for energy savings in continuous-duty pump and industrial applications.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">IE3</span><span class="prod-card-tag">NEMA Premium</span><span class="prod-card-tag">Energy Saving</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+  <div class="prod-card">
+    <h3>Inline Gearboxes</h3>
+    <p>Inline and right-angle gearboxes for speed reduction and torque multiplication in pump and mixer drive applications.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">Speed Reduction</span><span class="prod-card-tag">Right Angle</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+  <div class="prod-card">
+    <h3>Worm Gearboxes</h3>
+    <p>Worm gear reducers for low-speed, high-torque drive applications including agitators, mixers, and slow-speed conveying.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">Worm Gear</span><span class="prod-card-tag">High Torque</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+  <div class="prod-card">
+    <h3>Helical Gearboxes</h3>
+    <p>Helical and bevel-helical gear reducers for high-efficiency, moderate-to-high speed reduction in industrial drive applications.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">Helical</span><span class="prod-card-tag">High Efficiency</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+  <div class="prod-card">
+    <h3>Gear Motor Combos</h3>
+    <p>Integrated motor and gearbox assemblies for compact, direct-drive applications with matched torque and speed requirements.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">Integrated</span><span class="prod-card-tag">Compact Drive</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+</div>
+
+</div>
+
+<div class="prod-category">
+  <div class="prod-category-header"><span class="prod-category-num">04</span><h2>Power Transmission</h2></div>
+  <p class="prod-intro">Couplings, belts, pulleys, bearings, and power transmission components for pump drives and rotating equipment maintenance.</p>
+  <div class="prod-cards-4">
+  <div class="prod-card">
+    <h3>Flexible Couplings</h3>
+    <p>Jaw, grid, disc, and elastomeric couplings for pump-to-motor power transmission and misalignment compensation.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">Jaw</span><span class="prod-card-tag">Grid</span><span class="prod-card-tag">Disc</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+  <div class="prod-card">
+    <h3>V-Belts &amp; Sheaves</h3>
+    <p>Classical, narrow, and cogged V-belts with matched sheaves and pulleys for belt-driven pump and equipment applications.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">Classical V-Belt</span><span class="prod-card-tag">Narrow V-Belt</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+  <div class="prod-card">
+    <h3>Synchronous Belts</h3>
+    <p>Timing and synchronous belts for precision drive applications requiring no-slip power transmission.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">Timing Belt</span><span class="prod-card-tag">No-Slip</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+  <div class="prod-card">
+    <h3>Pulleys &amp; Sheaves</h3>
+    <p>Cast iron, steel, and adjustable pulleys and sheaves for V-belt and flat belt drive systems.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">Fixed</span><span class="prod-card-tag">Adjustable</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+  <div class="prod-card">
+    <h3>Rolling Element Bearings</h3>
+    <p>Ball bearings, roller bearings, and tapered roller bearings for pump bearing frames, motors, and rotating equipment.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">Ball Bearings</span><span class="prod-card-tag">Roller Bearings</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+  <div class="prod-card">
+    <h3>Bearing Housings</h3>
+    <p>Split and solid pillow block bearing housings, flange units, and take-up units for shaft support and equipment mounting.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">Pillow Block</span><span class="prod-card-tag">Split Housing</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+  <div class="prod-card">
+    <h3>Shaft Collars &amp; Locking</h3>
+    <p>Shaft collars, locking assemblies, and keyless bushings for secure component mounting on shafts.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">Shaft Locking</span><span class="prod-card-tag">Keyless</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+  <div class="prod-card">
+    <h3>Baseplates</h3>
+    <p>Fabricated and cast baseplates for pump and motor mounting, engineered for load, footprint, and grouting requirements.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">Fabricated Steel</span><span class="prod-card-tag">Cast Iron</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+</div>
+
+</div>
+
+<div class="prod-category">
+  <div class="prod-category-header"><span class="prod-category-num">05</span><h2>Mechanical Seals &amp; Sealing Systems</h2></div>
+  <p class="prod-intro">Mechanical seal cartridges, components, and API sealing systems for centrifugal pumps, process pumps, and rotating equipment.</p>
+  <div class="prod-cards-4">
+  <div class="prod-card">
+    <h3>Single Mechanical Seals</h3>
+    <p>Standard single-spring and multi-spring mechanical seals for general service centrifugal and process pump applications.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">Single Spring</span><span class="prod-card-tag">Multi-Spring</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+  <div class="prod-card">
+    <h3>Double Mechanical Seals</h3>
+    <p>Back-to-back and tandem double seal arrangements for toxic, hazardous, or abrasive fluids requiring secondary containment.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">Back-to-Back</span><span class="prod-card-tag">Tandem</span><span class="prod-card-tag">Hazardous Fluids</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+  <div class="prod-card">
+    <h3>Cartridge Seal Assemblies</h3>
+    <p>Pre-assembled cartridge mechanical seals for fast, accurate installation without measuring or setting. Single and double configurations.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">Pre-Set</span><span class="prod-card-tag">Easy Install</span><span class="prod-card-tag">Single / Double</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+  <div class="prod-card">
+    <h3>Seal Components</h3>
+    <p>Seal faces, springs, O-rings, gaskets, gland plates, sleeves, and individual seal components for repair and rebuild.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">Faces</span><span class="prod-card-tag">Springs</span><span class="prod-card-tag">O-Rings</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+  <div class="prod-card">
+    <h3>API Seal Plans</h3>
+    <p>API Plan 11, 13, 14, 21, 23, 32, 52, 53, 54, and 62 sealing system components and flush plan piping arrangements for process pump sealing.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">API 682</span><span class="prod-card-tag">Flush Plans</span><span class="prod-card-tag">Process Pumps</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+  <div class="prod-card">
+    <h3>Seal Support Systems</h3>
+    <p>Barrier fluid reservoirs, seal pots, heat exchangers, and pressure monitoring systems for dual seal and API plan applications.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">Seal Pot</span><span class="prod-card-tag">Barrier Fluid</span><span class="prod-card-tag">API Support</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+  <div class="prod-card">
+    <h3>Packing &amp; Gland</h3>
+    <p>Compression packing, gland followers, and lantern rings for packed stuffing box applications.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">Braided Packing</span><span class="prod-card-tag">Gland</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+  <div class="prod-card">
+    <h3>Lip Seals &amp; Gaskets</h3>
+    <p>Lip seals, shaft seals, and gasket materials for pump covers, bearing housings, and fluid containment applications.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">Shaft Seals</span><span class="prod-card-tag">Gaskets</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+</div>
+
+</div>
+
+<div class="prod-category">
+  <div class="prod-category-header"><span class="prod-category-num">06</span><h2>Valves, Vessels &amp; Process Equipment</h2></div>
+  <p class="prod-intro">Valves, pressure vessels, filters, heat exchangers, coolers, and pulsation dampeners for pump system piping and process applications.</p>
+  <div class="prod-cards-4">
+  <div class="prod-card">
+    <h3>Gate Valves</h3>
+    <p>Gate valves for pump isolation and on/off service in water, wastewater, industrial, and general process piping systems.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">Isolation</span><span class="prod-card-tag">Flanged</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+  <div class="prod-card">
+    <h3>Ball Valves</h3>
+    <p>Full-port and reduced-port ball valves for pump discharge isolation, chemical service, and general fluid handling.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">Full Port</span><span class="prod-card-tag">Chemical Service</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+  <div class="prod-card">
+    <h3>Check Valves</h3>
+    <p>Swing, silent, and nozzle check valves for pump discharge non-return service and backflow prevention.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">Swing</span><span class="prod-card-tag">Silent</span><span class="prod-card-tag">Nozzle</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+  <div class="prod-card">
+    <h3>Butterfly Valves</h3>
+    <p>Wafer and lug butterfly valves for large-bore pump isolation and throttling in water, HVAC, and process systems.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">Wafer</span><span class="prod-card-tag">Lug</span><span class="prod-card-tag">Actuated</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+  <div class="prod-card">
+    <h3>Pressure Relief Valves</h3>
+    <p>Spring-loaded pressure relief and safety relief valves for pump system overpressure protection.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">Overpressure</span><span class="prod-card-tag">Safety Relief</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+  <div class="prod-card">
+    <h3>Pressure Vessels</h3>
+    <p>ASME-coded pressure vessels, expansion tanks, bladder tanks, and accumulator vessels for pump and process systems.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">ASME</span><span class="prod-card-tag">Bladder Tank</span><span class="prod-card-tag">Expansion Tank</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+  <div class="prod-card">
+    <h3>Strainers &amp; Filters</h3>
+    <p>Y-strainers, basket strainers, duplex strainers, and cartridge filters for pump suction and process fluid filtration.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">Y-Strainer</span><span class="prod-card-tag">Basket</span><span class="prod-card-tag">Duplex</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+  <div class="prod-card">
+    <h3>Heat Exchangers &amp; Coolers</h3>
+    <p>Shell and tube, plate and frame, and brazed plate heat exchangers for seal flush cooling and process heat transfer.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">Shell &amp; Tube</span><span class="prod-card-tag">Plate Frame</span><span class="prod-card-tag">Brazed Plate</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+  <div class="prod-card">
+    <h3>Pulsation Dampeners</h3>
+    <p>Bladder and diaphragm pulsation dampeners for positive displacement pump discharge pulsation attenuation.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">Bladder</span><span class="prod-card-tag">Diaphragm</span><span class="prod-card-tag">PD Pump</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+  <div class="prod-card">
+    <h3>Air Release Valves</h3>
+    <p>Automatic air release and combination air valves for water distribution and pump discharge pipe air elimination.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">Air Release</span><span class="prod-card-tag">Combination</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+</div>
+
+</div>
+
+<div class="prod-category">
+  <div class="prod-category-header"><span class="prod-category-num">07</span><h2>Machining Tools &amp; Cutting Consumables</h2></div>
+  <p class="prod-intro">Cutting inserts, tool holders, and machining consumables for pump component machining and repair shop operations.</p>
+  <div class="prod-cards-3">
+  <div class="prod-card">
+    <h3>Cutting Inserts</h3>
+    <p>Carbide and ceramic turning, milling, and boring inserts for machining pump casings, impellers, shafts, and wear components.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">Carbide</span><span class="prod-card-tag">Ceramic</span><span class="prod-card-tag">Turning</span><span class="prod-card-tag">Milling</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+  <div class="prod-card">
+    <h3>Tool Holders</h3>
+    <p>Turning tool holders, boring bars, milling arbors, and indexable tool systems for CNC and manual lathe and mill operations.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">Turning</span><span class="prod-card-tag">Boring Bar</span><span class="prod-card-tag">Indexable</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+  <div class="prod-card">
+    <h3>Machining Accessories</h3>
+    <p>Drill chucks, collets, workholding, cutting fluids, and shop consumables for precision machining of pump and rotating equipment components.</p>
+    <div class="prod-card-tags"><span class="prod-card-tag">Workholding</span><span class="prod-card-tag">Cutting Fluids</span><span class="prod-card-tag">Collets</span></div>
+    <a href="request-a-quote.html">Get a Quote</a>
+  </div>
+</div>
+
+</div>
+</div><!-- end section-wrap -->
 
 <div class="cta-band cta-red">
   <div>
-    <h2>Need a Pump or Replacement Part?</h2>
-    <p>Send RED Systems the application details, existing pump model, or parts required. We will respond with options, lead times, and pricing.</p>
+    <h2>Need a Product or Replacement Part?</h2>
+    <p>Send RED Systems the application details, equipment model, or part number. We will respond with availability, lead time, and pricing.</p>
   </div>
-  <a href="request-a-quote.html" class="btn-white">Request a Quote</a>
+  <div style="display:flex;gap:12px;flex-wrap:wrap">
+    <a href="request-a-quote.html" class="btn-white">Request a Quote</a>
+    <a href="contact.html" class="btn-outline">Talk to Sales</a>
+  </div>
 </div>
 
-<footer class="footer-simple" style="border-top:2px solid #C8201A;background:#0D0D0D">
-  <a href="index.html" class="footer-brand"><span>RED</span> SYSTEMS</a>
-  <div class="footer-links-row"><a href="pump-repair.html">Services</a><a href="industries.html">Industries</a><a href="service-areas.html">Service Areas</a><a href="contact.html">Contact</a><a href="request-a-quote.html">Request a Quote</a></div>
-  <div class="footer-copy">&copy; 2026 RED Systems &mdash; Pump Distribution, Repair &amp; Field Service, Ontario</div>
+<footer>
+  <div class="footer-grid">
+    <div>
+      <a href="index.html" class="footer-brand"><span>RED</span> SYSTEMS</a>
+      <p class="footer-desc">Pump distribution, repair, rebuilds, field service, fabrication, and controls engineering for industrial, municipal, and commercial customers across Ontario.</p>
+      <div style="margin-top:16px;display:flex;flex-direction:column;gap:6px">
+        <a href="tel:2893273242" style="font-size:13px;color:#666;text-decoration:none">(289) 327-3242</a>
+        <a href="mailto:sales@redsystems.ca" style="font-size:13px;color:#666;text-decoration:none">sales@redsystems.ca</a>
+        <a href="mailto:service@redsystems.ca" style="font-size:13px;color:#666;text-decoration:none">service@redsystems.ca</a>
+        <span style="font-size:12px;color:#444">1180 Britannia Rd E, Mississauga, ON L4W 1C8</span>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul class="footer-links">
+        <li><a href="pump-repair.html">Pump Repair</a></li>
+        <li><a href="pump-distribution.html">Pump Distribution</a></li>
+        <li><a href="field-service.html">Field Service</a></li>
+        <li><a href="mechanical-services.html">Mechanical Services</a></li>
+        <li><a href="fabrication.html">Fabrication Division</a></li>
+        <li><a href="controls.html">Controls Division</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul class="footer-links">
+        <li><a href="about.html">About RED Systems</a></li>
+        <li><a href="service-areas.html">Service Areas</a></li>
+        <li><a href="industries.html">Industries</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Get Support</h4>
+      <ul class="footer-links">
+        <li><a href="request-a-quote.html">Request a Quote</a></li>
+        <li><a href="pump-repair-mississauga.html">Mississauga</a></li>
+        <li><a href="pump-repair-toronto.html">Toronto</a></li>
+        <li><a href="pump-repair-hamilton.html">Hamilton</a></li>
+        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-copy">&copy; 2026 RED Systems &mdash; 1180 Britannia Rd E, Mississauga, ON L4W 1C8 &mdash; <a href="tel:2893273242" style="color:#444;text-decoration:none">(289) 327-3242</a></div>
+    <a href="privacy-policy.html" class="footer-copy">Privacy Policy</a>
+  </div>
 </footer>
 <a href="request-a-quote.html" class="mobile-sticky-cta">Request Service</a>
 <script src="js/main.js"></script>
