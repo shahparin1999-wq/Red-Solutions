@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Pump Distribution, Repair and Field Service Ontario | RED Systems</title>
-<meta name="description" content="RED Systems supports pump distribution, repair, rebuilds, field service, mechanical service, parts, and pump packages across Ontario.">
+<title>Industrial Pump Sales, Service & Engineered Systems Ontario | RED Systems</title>
+<meta name="description" content="RED Systems provides industrial pump sales, repair, rebuilds, field service, custom fabrication, and controls engineering for industrial, municipal, and commercial customers across Ontario.">
 <link rel="canonical" href="https://www.redsystems.ca/">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
@@ -13,32 +13,21 @@
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   "name": "RED Systems",
-  "description": "Pump distribution, repair, rebuilds, field service, and mechanical services for industrial, municipal, and commercial customers across Ontario.",
-  "url": "https://www.redsystems.ca",
+  "description": "Industrial pump sales, repair, fabrication and controls engineering across Ontario",
   "telephone": "+1-289-327-3242",
   "email": "sales@redsystems.ca",
-  "areaServed": ["Mississauga","Brampton","Toronto","Vaughan","Oakville","Burlington","Hamilton","Cambridge","Kitchener","Waterloo","Guelph","Markham","Scarborough","Etobicoke","Milton","Ontario"],
-  "address": { "@type": "PostalAddress", "streetAddress": "1180 Britannia Rd E", "addressLocality": "Mississauga", "addressRegion": "ON", "postalCode": "L4W 1C8", "addressCountry": "CA" }
+  "address": {"@type": "PostalAddress", "streetAddress": "1180 Britannia Rd E", "addressLocality": "Mississauga", "addressRegion": "ON", "postalCode": "L4W 1C8", "addressCountry": "CA"},
+  "areaServed": "Ontario, Canada",
+  "url": "https://www.redsystems.ca"
 }
 </script>
 </head>
 <body>
-
-<nav>
+<header class="site-header">
   <a href="index.html" class="nav-logo"><span>RED</span> SYSTEMS</a>
-  <ul class="nav-links">
-    <li class="has-dropdown"><a href="pump-repair.html">Services</a>
-      <div class="nav-dropdown">
-        <span class="dropdown-section">Pump &amp; Mechanical</span>
-        <a href="pump-repair.html">Pump Repair &amp; Rebuilds</a>
-        <a href="pump-distribution.html">Pump Distribution</a>
-        <a href="field-service.html">Field Service</a>
-        <a href="mechanical-services.html">Mechanical Services</a>
-        <span class="dropdown-section">Divisions</span>
-        <a href="fabrication.html">Fabrication Division</a>
-        <a href="controls.html">Controls Division</a>
-      </div>
-    </li>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="pump-repair.html" id="services-trigger">Services &#9660;</a></li>
+    <li><a href="equipment-new-sales.html">Equipment</a></li>
     <li><a href="products.html">Products</a></li>
     <li><a href="industries.html">Industries</a></li>
     <li><a href="service-areas.html">Service Areas</a></li>
@@ -46,190 +35,316 @@
     <li><a href="contact.html">Contact</a></li>
   </ul>
   <a href="request-a-quote.html" class="nav-cta">Request a Quote</a>
-  <button class="nav-toggle" aria-label="Menu">&#9776;</button>
-</nav>
+  <button class="nav-toggle" id="nav-toggle" aria-label="Open menu">&#9776;</button>
+  <div class="sd" id="services-dropdown">
+    <div class="sd-inner">
+      <div class="sd-col">
+        <div class="sd-label">Pump &amp; Mechanical</div>
+        <a href="pump-repair.html">Pump Repair &amp; Rebuilds</a>
+        <a href="centrifugal-pump-repair.html">Centrifugal Pump Repair</a>
+        <a href="mechanical-seal-replacement.html">Mechanical Seal Replacement</a>
+        <a href="laser-alignment.html">Laser Alignment</a>
+        <a href="vibration-analysis.html">Vibration Analysis</a>
+        <a href="emergency-pump-repair.html">Emergency Pump Repair</a>
+      </div>
+      <div class="sd-col">
+        <div class="sd-label">Distribution &amp; Field</div>
+        <a href="equipment-new-sales.html">Equipment &amp; New Sales</a>
+        <a href="field-service.html">Field Service</a>
+        <a href="mechanical-services.html">Mechanical Services</a>
+        <a href="pump-troubleshooting.html">Pump Troubleshooting</a>
+        <a href="pump-rebuild-service.html">Pump Rebuild Service</a>
+      </div>
+      <div class="sd-col">
+        <div class="sd-label">Divisions</div>
+        <a href="fabrication.html">Fabrication Division</a>
+        <a href="controls.html">Controls Division</a>
+        <div class="sd-label" style="margin-top:20px">Quick Links</div>
+        <a href="request-a-quote.html">Request a Quote</a>
+        <a href="contact.html">Contact RED Systems</a>
+      </div>
+    </div>
+  </div>
+</header>
 
+<!-- ═══════════════════════════════════════════
+     HERO — dark, split layout with image right
+═══════════════════════════════════════════════ -->
 <div class="hero hero-split">
   <div class="hero-inner">
-    <div class="hero-eyebrow">Ontario Pump Specialists</div>
-    <h1>Pump Distribution,<br>Repair and<br><span>Field Service</span></h1>
-    <p class="hero-sub">RED Systems supports industrial, municipal, and commercial customers with pump supply, repair, rebuilds, mechanical service, and field support across Ontario.</p>
-    <p class="hero-support">Support for pumps, seals, motors, couplings, baseplates, parts, troubleshooting, and on site service.</p>
+    <div class="hero-eyebrow">Ontario Industrial &amp; Commercial</div>
+    <h1 class="hero-h1">Industrial Equipment Sales,<br>Pump Service &amp; Engineered Systems</h1>
+    <p class="hero-sub">RED Systems supplies pumps, motors, controls, and rotating equipment — and backs every sale with in-house repair, field service, custom fabrication, and controls engineering across Ontario.</p>
     <div class="hero-btns">
-      <a href="request-a-quote.html" class="btn-primary">Request Service</a>
-      <a href="contact.html" class="btn-outline">Get a Quote</a>
+      <a href="request-a-quote.html" class="btn-primary">Request a Quote</a>
+      <a href="pump-repair.html" class="btn-outline-light">Our Services</a>
     </div>
-    <div class="hero-contact-bar">
-      <a href="tel:2893273242" class="hero-contact-item">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.52 2 2 0 0 1 3.6 1.3h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6 6l.92-.92a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-        (289) 327-3242
+    <div class="hero-quick">
+      <a href="tel:2893273242" class="hero-quick-item">
+        <span class="hero-quick-label">Call Sales</span>
+        <span class="hero-quick-val">(289) 327-3242</span>
       </a>
-      <a href="mailto:sales@redsystems.ca" class="hero-contact-item">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-        sales@redsystems.ca
+      <a href="emergency-pump-repair.html" class="hero-quick-item hero-quick-red">
+        <span class="hero-quick-label">Pump Down?</span>
+        <span class="hero-quick-val">Emergency Support</span>
       </a>
-      <span class="hero-contact-item">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-        1180 Britannia Rd E, Mississauga, ON L4W 1C8
-      </span>
     </div>
   </div>
   <div class="hero-image-wrap">
     <picture>
       <source srcset="img/hero-pump-package.webp" type="image/webp">
-      <img src="img/hero-pump-package.png" alt="RED Systems pump package — centrifugal pump, motor, piping, and control panel on fabricated baseplate" class="hero-img">
+      <img src="img/hero-pump-package.png" alt="Custom engineered pump package fabricated by RED Systems — centrifugal pump, motor, piping and control panel on fabricated steel baseplate" class="hero-img">
     </picture>
+    <div class="hero-image-caption">Custom pump skid — fabricated in Ontario</div>
   </div>
 </div>
 
-<div class="trust-bar">
-  <div class="trust-inner">
-    <div class="trust-item">Pump Repair &amp; Rebuilds</div>
-    <div class="trust-item">Field Service Support</div>
-    <div class="trust-item">Mechanical Seal Replacement</div>
-    <div class="trust-item">Pump Sizing &amp; Selection</div>
-    <div class="trust-item">Industrial &amp; Municipal</div>
-  </div>
-</div>
+<!-- ═══════════════════════════════════════════
+     4 DIVISIONS — light grey background
+═══════════════════════════════════════════════ -->
+<div class="home-section-grey">
+  <div class="section-inner" style="max-width:1200px;margin:0 auto">
+    <div class="section-label" style="color:var(--red)">What We Do</div>
+    <h2 class="section-title" style="color:var(--text-dark);margin-bottom:32px">Four Core Capabilities Under One Roof</h2>
+    <div class="divisions-grid">
 
-<section style="padding:64px 32px 0">
-  <div class="section-label">Core Services</div>
-  <h2 class="section-title">What RED Systems Does</h2>
-  <p class="section-sub">From new pump supply and parts to field troubleshooting, rebuilds, and mechanical service &mdash; practical support for critical rotating equipment.</p>
-</section>
-<div class="services-grid">
-  <div class="service-card">
-    <div class="service-icon"><svg width="18" height="18" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4"/></svg></div>
-    <h3>Pump Distribution</h3>
-    <p>Supply support for centrifugal, ANSI process, self priming, split case, vertical, end suction, submersible pumps, booster packages, and related equipment.</p>
-    <a class="card-link" href="pump-distribution.html">View Products</a>
-  </div>
-  <div class="service-card">
-    <div class="service-icon"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div>
-    <h3>Pump Repair</h3>
-    <p>Inspection, repair, and rebuild support for pumps experiencing leakage, vibration, bearing issues, seal failure, performance loss, overheating, or mechanical damage.</p>
-    <a class="card-link" href="pump-repair.html">Pump Repair Services</a>
-  </div>
-  <div class="service-card">
-    <div class="service-icon"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
-    <h3>Field Service</h3>
-    <p>On-site support for troubleshooting, pump removal, reinstallation, startup assistance, alignment, vibration-related issues, and service planning.</p>
-    <a class="card-link" href="field-service.html">Field Service</a>
-  </div>
-  <div class="service-card">
-    <div class="service-icon"><svg width="18" height="18" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M4.93 4.93a10 10 0 0 0 0 14.14"/></svg></div>
-    <h3>Mechanical Services</h3>
-    <p>Support for mechanical seals, couplings, motors, baseplates, alignment, rotating equipment components, and related mechanical issues.</p>
-    <a class="card-link" href="mechanical-services.html">Mechanical Services</a>
-  </div>
-  <div class="service-card">
-    <div class="service-icon"><svg width="18" height="18" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
-    <h3>Pump Packages</h3>
-    <p>Pump, motor, coupling, baseplate, guard, seal, accessories, and control support for new installations, replacement packages, and process upgrades.</p>
-    <a class="card-link" href="pump-distribution.html">Pump Packages</a>
-  </div>
-  <div class="service-card">
-    <div class="service-icon"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg></div>
-    <h3>Replacement Parts</h3>
-    <p>Support for pump parts, seals, gaskets, bearings, wear components, motors, couplings, baseplates, and accessories. Parts supply for shop or field service.</p>
-    <a class="card-link" href="products.html">Parts Support</a>
-  </div>
-</div>
+      <div class="division-card">
+        <div class="division-img">
+          <div class="img-placeholder" style="min-height:200px">
+            <div class="img-placeholder-tag">Image</div>
+            <div class="img-placeholder-icon">🏭</div>
+            <div class="img-placeholder-label">Equipment &amp; New Sales</div>
+            <div class="img-placeholder-desc">Pump showroom / equipment warehouse, motors on shelves, pumps on display</div>
+          </div>
+        </div>
+        <div class="division-body">
+          <div class="division-num">01</div>
+          <h3>Equipment &amp; New Sales</h3>
+          <p>Pumps, motors, VFDs, gearboxes, mechanical seals, and rotating equipment for industrial, municipal, and commercial applications. Brands include WEG, TECO-Westinghouse, TechTop, and more.</p>
+          <a href="equipment-new-sales.html" class="division-link">View Equipment &rarr;</a>
+        </div>
+      </div>
 
-<div class="emergency">
-  <div class="emergency-content">
-    <h2>Pump Down or Causing Production Issues?</h2>
-    <p>When a pump fails, runs hot, leaks, vibrates, loses pressure, or creates a shutdown risk, RED Systems can help assess the issue and support the next step. We work with customers to determine whether the pump needs service, rebuild, replacement parts, field support, or a complete replacement.</p>
-  </div>
-  <div class="emergency-cta">
-    <a href="request-a-quote.html" class="btn-white">Request Urgent Support</a>
-  </div>
-</div>
+      <div class="division-card">
+        <div class="division-img">
+          <div class="img-placeholder" style="min-height:200px">
+            <div class="img-placeholder-tag">Image</div>
+            <div class="img-placeholder-icon">🔧</div>
+            <div class="img-placeholder-label">Pump Repair Shop</div>
+            <div class="img-placeholder-desc">Technician repairing centrifugal pump on workbench, seal replacement, bearing work</div>
+          </div>
+        </div>
+        <div class="division-body">
+          <div class="division-num">02</div>
+          <h3>Service &amp; Repair</h3>
+          <p>Centrifugal pump repair and rebuild, mechanical seal replacement, laser alignment, vibration analysis, and emergency pump support for industrial and municipal customers across Ontario.</p>
+          <a href="pump-repair.html" class="division-link">View Services &rarr;</a>
+        </div>
+      </div>
 
-<section class="light-section">
-  <div class="section-label">Products &amp; Equipment</div>
-  <h2 class="section-title">Pumps, Parts and Rotating Equipment</h2>
-  <p class="section-sub">Supply support for centrifugal pumps, process pumps, seals, motors, baseplates, couplings, control panels, VFDs, and replacement components.</p>
-  <div class="products-grid">
-    <div class="product-tag">Centrifugal Pumps</div>
-    <div class="product-tag">ANSI Process Pumps</div>
-    <div class="product-tag">Self Priming Pumps</div>
-    <div class="product-tag">Split Case Pumps</div>
-    <div class="product-tag">Vertical Pumps</div>
-    <div class="product-tag">End Suction Pumps</div>
-    <div class="product-tag">Submersible Pumps</div>
-    <div class="product-tag">Booster Pump Packages</div>
-    <div class="product-tag">Mechanical Seals</div>
-    <div class="product-tag">Electric Motors</div>
-    <div class="product-tag">Couplings</div>
-    <div class="product-tag">Baseplates</div>
-    <div class="product-tag">Control Panels &amp; VFDs</div>
-  </div>
-  <div style="margin-top:24px">
-    <a href="products.html" class="btn-primary">View All Products</a>
-  </div>
-</section>
+      <div class="division-card">
+        <div class="division-img">
+          <div class="img-placeholder" style="min-height:200px">
+            <div class="img-placeholder-tag">Image</div>
+            <div class="img-placeholder-icon">⚙️</div>
+            <div class="img-placeholder-label">Field Service</div>
+            <div class="img-placeholder-desc">Technician on-site doing laser alignment or field service at industrial plant</div>
+          </div>
+        </div>
+        <div class="division-body">
+          <div class="division-num">03</div>
+          <h3>Field &amp; Mechanical Services</h3>
+          <p>On-site pump removal, reinstallation, laser alignment, vibration analysis, startup support, and mechanical services. Available across Ontario for equipment that cannot be moved to a shop.</p>
+          <a href="field-service.html" class="division-link">View Field Service &rarr;</a>
+        </div>
+      </div>
 
-<section>
-  <div class="section-label">Industries Served</div>
-  <h2 class="section-title">Industrial, Municipal and Commercial Applications</h2>
-  <p class="section-sub">RED Systems supports pump supply, repair, and field service across a broad range of industrial, municipal, commercial, and process applications.</p>
-  <div class="industries-grid">
-    <div class="industry-item"><div class="industry-dot"></div><span>Water &amp; Wastewater</span></div>
-    <div class="industry-item"><div class="industry-dot"></div><span>Municipal Infrastructure</span></div>
-    <div class="industry-item"><div class="industry-dot"></div><span>Industrial Manufacturing</span></div>
-    <div class="industry-item"><div class="industry-dot"></div><span>Chemical Processing</span></div>
-    <div class="industry-item"><div class="industry-dot"></div><span>Food &amp; Beverage</span></div>
-    <div class="industry-item"><div class="industry-dot"></div><span>Commercial Buildings</span></div>
-    <div class="industry-item"><div class="industry-dot"></div><span>HVAC &amp; Mechanical Contractors</span></div>
-    <div class="industry-item"><div class="industry-dot"></div><span>Mining &amp; Aggregates</span></div>
-    <div class="industry-item"><div class="industry-dot"></div><span>Power &amp; Utilities</span></div>
-    <div class="industry-item"><div class="industry-dot"></div><span>General Process Industries</span></div>
-  </div>
-</section>
+      <div class="division-card">
+        <div class="division-img">
+          <div class="img-placeholder" style="min-height:200px">
+            <div class="img-placeholder-tag">Image</div>
+            <div class="img-placeholder-icon">🏗️</div>
+            <div class="img-placeholder-label">Fabrication Division</div>
+            <div class="img-placeholder-desc">Custom fabricated pump skid or process package, piping, valves, control panel, steel baseplate</div>
+          </div>
+        </div>
+        <div class="division-body">
+          <div class="division-num">04</div>
+          <h3>Fabrication &amp; Controls</h3>
+          <p>Custom pump skids, process packages, seal support systems, and engineered piping assemblies. VFD panels, PLC controls, MCC, and SCADA built and commissioned by the RED Systems Controls Division.</p>
+          <a href="fabrication.html" class="division-link">View Fabrication &rarr;</a>
+        </div>
+      </div>
 
-<section class="dark-section">
-  <div class="section-label" style="color:#C8201A">Why RED Systems</div>
-  <h2 class="section-title white">Practical Pump Support From Supply to Service</h2>
-  <div class="why-grid">
-    <div>
-      <p class="why-copy">RED Systems works with customers who need clear technical support, fast response, and practical options. Not every pump needs to be replaced. Some pumps can be repaired, rebuilt, or returned to service with the right parts and service plan.</p>
-      <p class="why-copy" style="margin-top:16px">We support both shop repair and field service work across industrial, municipal, commercial, and process applications throughout Ontario.</p>
     </div>
-    <ul class="why-points">
-      <li class="why-point"><div class="why-check"></div><span>Practical technical support &mdash; not generic recommendations</span></li>
-      <li class="why-point"><div class="why-check"></div><span>Fast response on repair and service requests</span></li>
-      <li class="why-point"><div class="why-check"></div><span>Distribution plus service capability under one contact</span></li>
-      <li class="why-point"><div class="why-check"></div><span>Repair-first approach when replacement is not required</span></li>
-      <li class="why-point"><div class="why-check"></div><span>Access to pumps, parts, seals, motors, couplings, and accessories</span></li>
-      <li class="why-point"><div class="why-check"></div><span>Support for industrial, municipal, commercial, and process applications</span></li>
-    </ul>
   </div>
-</section>
+</div>
 
-<section class="light-section">
-  <div class="section-label">Service Areas</div>
-  <h2 class="section-title">Pump Service and Supply Support Across Ontario</h2>
-  <p class="area-text">RED Systems supports customers across Ontario, including Mississauga, Brampton, Toronto, Vaughan, Oakville, Burlington, Hamilton, Cambridge, Kitchener, Waterloo, Guelph, Markham, Scarborough, Etobicoke, Milton, and surrounding areas.</p>
-  <div class="area-tags">
-    <a href="pump-repair-mississauga.html" class="area-tag">Mississauga</a>
-    <a href="pump-repair-brampton.html" class="area-tag">Brampton</a>
-    <a href="pump-repair-toronto.html" class="area-tag">Toronto</a>
-    <a href="service-areas.html" class="area-tag">Vaughan</a>
-    <a href="service-areas.html" class="area-tag">Oakville</a>
-    <a href="service-areas.html" class="area-tag">Burlington</a>
-    <a href="pump-repair-hamilton.html" class="area-tag">Hamilton</a>
-    <a href="service-areas.html" class="area-tag">Cambridge</a>
-    <a href="pump-repair-kitchener.html" class="area-tag">Kitchener</a>
-    <a href="service-areas.html" class="area-tag">Waterloo</a>
-    <a href="service-areas.html" class="area-tag">Guelph</a>
-    <a href="service-areas.html" class="area-tag">Markham</a>
-    <a href="pump-repair-scarborough.html" class="area-tag">Scarborough</a>
-    <a href="service-areas.html" class="area-tag">Etobicoke</a>
-    <a href="service-areas.html" class="area-tag">Milton</a>
+<!-- ═══════════════════════════════════════════
+     EQUIPMENT HIGHLIGHT — white background
+═══════════════════════════════════════════════ -->
+<div class="home-section-white">
+  <div class="section-inner" style="max-width:1200px;margin:0 auto">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center">
+      <div>
+        <div class="section-label" style="color:var(--red)">Equipment &amp; New Sales</div>
+        <h2 class="section-title" style="color:var(--text-dark)">Pumps, Motors &amp; Rotating Equipment for Ontario Industry</h2>
+        <p style="font-size:15px;color:var(--text-mid);line-height:1.75;margin-bottom:20px">RED Systems supplies pumps of every type, CSA-approved electric motors, VFDs, gearboxes, mechanical seals, and power transmission components. We stock and source from leading manufacturers to serve industrial, municipal, and commercial customers across Ontario.</p>
+        <ul class="home-feature-list">
+          <li>Centrifugal, AODD, progressive cavity, lobe, peristaltic, and hygienic pumps</li>
+          <li>CSA-approved motors — Class I Div 1, Class I Div 2, IEEE 841, TEFC, explosion-proof</li>
+          <li>VFDs, soft starters, and pump control panels</li>
+          <li>Mechanical seals, API seal plans, and seal support systems</li>
+          <li>Gearboxes, couplings, belts, bearings, and power transmission</li>
+        </ul>
+        <div style="display:flex;gap:12px;margin-top:28px;flex-wrap:wrap">
+          <a href="equipment-new-sales.html" class="btn-primary-dark">View All Equipment</a>
+          <a href="request-a-quote.html" class="btn-outline-dark">Request Pricing</a>
+        </div>
+      </div>
+      <div>
+        <div class="img-placeholder" style="min-height:380px;border-radius:2px">
+          <div class="img-placeholder-tag">Image</div>
+          <div class="img-placeholder-icon">⚡</div>
+          <div class="img-placeholder-label">Motors &amp; Equipment</div>
+          <div class="img-placeholder-desc">Row of industrial electric motors on shelving or warehouse racking — WEG/TECO branding visible, various frame sizes</div>
+        </div>
+      </div>
+    </div>
   </div>
-  <a href="service-areas.html" class="btn-primary">View Service Areas</a>
-</section>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     REPAIR HUB — light grey
+═══════════════════════════════════════════════ -->
+<div class="home-section-grey">
+  <div class="section-inner" style="max-width:1200px;margin:0 auto">
+    <div class="section-label" style="color:var(--red)">Service &amp; Repair</div>
+    <h2 class="section-title" style="color:var(--text-dark);margin-bottom:8px">Pump Repair and Rotating Equipment Service</h2>
+    <p style="font-size:15px;color:var(--text-mid);max-width:640px;margin-bottom:36px">From emergency seal failure to scheduled preventive rebuilds — RED Systems provides centrifugal pump repair, laser alignment, vibration analysis, and field service for industrial and municipal customers across Ontario.</p>
+    <div class="service-cards-grid">
+      <a href="centrifugal-pump-repair.html" class="service-hub-tile">
+        <div class="sht-num">01</div>
+        <h3>Centrifugal Pump Repair</h3>
+        <p>Seal, bearing, impeller, and wear ring service for end suction, ANSI, split case, and inline centrifugal pumps.</p>
+      </a>
+      <a href="mechanical-seal-replacement.html" class="service-hub-tile">
+        <div class="sht-num">02</div>
+        <h3>Mechanical Seal Replacement</h3>
+        <p>Single, double, and cartridge seal identification, sourcing, and replacement. API flush plan support.</p>
+      </a>
+      <a href="pump-rebuild-service.html" class="service-hub-tile">
+        <div class="sht-num">03</div>
+        <h3>Pump Rebuild Service</h3>
+        <p>Complete teardown, component inspection, parts replacement, and reassembly to OEM specification.</p>
+      </a>
+      <a href="laser-alignment.html" class="service-hub-tile">
+        <div class="sht-num">04</div>
+        <h3>Laser Alignment</h3>
+        <p>Pump-to-motor laser alignment to OEM tolerances, soft foot correction, and alignment documentation.</p>
+      </a>
+      <a href="vibration-analysis.html" class="service-hub-tile">
+        <div class="sht-num">05</div>
+        <h3>Vibration Analysis</h3>
+        <p>On-site vibration measurement and fault identification — misalignment, imbalance, bearing defects, cavitation.</p>
+      </a>
+      <a href="emergency-pump-repair.html" class="service-hub-tile sht-red">
+        <div class="sht-num">06</div>
+        <h3>Emergency Pump Repair</h3>
+        <p>Urgent support for pump failures causing production shutdowns. Call (289) 327-3242 directly.</p>
+      </a>
+    </div>
+    <div style="margin-top:28px">
+      <a href="pump-repair.html" class="btn-primary-dark">All Service Capabilities</a>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     FABRICATION — white background, image left
+═══════════════════════════════════════════════ -->
+<div class="home-section-white">
+  <div class="section-inner" style="max-width:1200px;margin:0 auto">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center">
+      <div>
+        <div class="img-placeholder" style="min-height:400px">
+          <div class="img-placeholder-tag">Image</div>
+          <div class="img-placeholder-icon">🔩</div>
+          <div class="img-placeholder-label">Custom Pump Skid Fabrication</div>
+          <div class="img-placeholder-desc">Completed pump skid package — duplex or triplex arrangement, carbon steel frame, piping, valves, and control panel, clean shop background</div>
+        </div>
+      </div>
+      <div>
+        <div class="section-label" style="color:var(--red)">Fabrication Division</div>
+        <h2 class="section-title" style="color:var(--text-dark)">Custom Pump Skids &amp; Engineered Process Packages</h2>
+        <p style="font-size:15px;color:var(--text-mid);line-height:1.75;margin-bottom:20px">The RED Systems Fabrication Division designs and builds custom pump skids, process packages, seal support systems, and piping assemblies for industrial, municipal, and commercial applications across Ontario.</p>
+        <div class="fab-quick-list">
+          <div class="fab-ql-item"><span class="fab-ql-dot"></span>Custom pump skids — single, duplex, triplex</div>
+          <div class="fab-ql-item"><span class="fab-ql-dot"></span>Seal support and lube-oil system packages</div>
+          <div class="fab-ql-item"><span class="fab-ql-dot"></span>Chemical dosing and booster packages</div>
+          <div class="fab-ql-item"><span class="fab-ql-dot"></span>P&amp;ID and general arrangement drawings provided</div>
+          <div class="fab-ql-item"><span class="fab-ql-dot"></span>Submittal documentation package with every build</div>
+          <div class="fab-ql-item"><span class="fab-ql-dot"></span>VFD and controls integration available</div>
+        </div>
+        <div style="display:flex;gap:12px;margin-top:28px;flex-wrap:wrap">
+          <a href="fabrication.html" class="btn-primary-dark">Fabrication Division</a>
+          <a href="request-a-quote.html" class="btn-outline-dark">Request a Build Quote</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     INDUSTRIES / SERVICE AREAS — dark band
+═══════════════════════════════════════════════ -->
+<div style="background:var(--charcoal);padding:56px 32px">
+  <div style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:64px">
+    <div>
+      <div class="section-label" style="color:var(--red)">Industries Served</div>
+      <h2 style="font-family:'Barlow Condensed',sans-serif;font-size:28px;font-weight:800;text-transform:uppercase;color:var(--white);margin-bottom:20px">Industrial, Municipal &amp; Commercial</h2>
+      <div class="industry-list-dark">
+        <div class="ind-item-d">Manufacturing &amp; Production</div>
+        <div class="ind-item-d">Water &amp; Wastewater Treatment</div>
+        <div class="ind-item-d">Chemical &amp; Process Industry</div>
+        <div class="ind-item-d">HVAC &amp; Building Services</div>
+        <div class="ind-item-d">Food &amp; Beverage Processing</div>
+        <div class="ind-item-d">Oil &amp; Gas</div>
+        <div class="ind-item-d">Pharmaceutical</div>
+        <div class="ind-item-d">Mining &amp; Aggregates</div>
+      </div>
+      <a href="industries.html" style="display:inline-block;margin-top:20px;font-size:12px;font-weight:600;color:var(--red);letter-spacing:0.08em;text-transform:uppercase;text-decoration:none">All Industries &rarr;</a>
+    </div>
+    <div>
+      <div class="section-label" style="color:var(--red)">Service Area</div>
+      <h2 style="font-family:'Barlow Condensed',sans-serif;font-size:28px;font-weight:800;text-transform:uppercase;color:var(--white);margin-bottom:20px">Across Ontario</h2>
+      <p style="font-size:14px;color:#aaa;margin-bottom:20px;line-height:1.7">RED Systems serves industrial, municipal, and commercial customers across Southern Ontario from our Mississauga location. Service areas include the Greater Toronto Area, Hamilton, Niagara, Kitchener-Waterloo, Guelph, Cambridge, and surrounding regions.</p>
+      <div class="city-grid-dark">
+        <a href="pump-repair-mississauga.html">Mississauga</a><a href="pump-repair-brampton.html">Brampton</a>
+        <a href="pump-repair-toronto.html">Toronto</a><a href="pump-repair-vaughan.html">Vaughan</a>
+        <a href="pump-repair-hamilton.html">Hamilton</a><a href="pump-repair-oakville.html">Oakville</a>
+        <a href="pump-repair-burlington.html">Burlington</a><a href="pump-repair-kitchener.html">Kitchener</a>
+        <a href="pump-repair-waterloo.html">Waterloo</a><a href="pump-repair-guelph.html">Guelph</a>
+        <a href="pump-repair-cambridge.html">Cambridge</a><a href="pump-repair-markham.html">Markham</a>
+      </div>
+      <a href="service-areas.html" style="display:inline-block;margin-top:20px;font-size:12px;font-weight:600;color:var(--red);letter-spacing:0.08em;text-transform:uppercase;text-decoration:none">All Service Areas &rarr;</a>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     CONTACT CTA — red band
+═══════════════════════════════════════════════ -->
+<div class="cta-band cta-red">
+  <div>
+    <h2>Ready to Talk?</h2>
+    <p>Send RED Systems the equipment details, application, and what you need. We will respond with pricing, availability, or a service recommendation.</p>
+  </div>
+  <div style="display:flex;gap:12px;flex-wrap:wrap">
+    <a href="request-a-quote.html" class="btn-white">Request a Quote</a>
+    <a href="tel:2893273242" class="btn-outline" style="color:white;border-color:rgba(255,255,255,0.5)">(289) 327-3242</a>
+  </div>
+</div>
 
 <footer>
   <div class="footer-grid">
@@ -247,7 +362,7 @@
       <h4>Services</h4>
       <ul class="footer-links">
         <li><a href="pump-repair.html">Pump Repair</a></li>
-        <li><a href="pump-distribution.html">Pump Distribution</a></li>
+        <li><a href="equipment-new-sales.html">Equipment &amp; New Sales</a></li>
         <li><a href="field-service.html">Field Service</a></li>
         <li><a href="mechanical-services.html">Mechanical Services</a></li>
         <li><a href="fabrication.html">Fabrication Division</a></li>
@@ -280,7 +395,6 @@
     <a href="privacy-policy.html" class="footer-copy">Privacy Policy</a>
   </div>
 </footer>
-
 <a href="request-a-quote.html" class="mobile-sticky-cta">Request Service</a>
 <script src="js/main.js"></script>
 </body>

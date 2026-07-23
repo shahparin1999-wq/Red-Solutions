@@ -1,46 +1,30 @@
 <!DOCTYPE html>
-<html lang="en"><head>
+<html lang="en">
+<head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Pump Package Fabrication and Engineering | RED Systems</title>
-<meta name="description" content="RED Systems Fabrication Division provides custom pump skid design, engineering, structural fabrication, piping, and package assembly for industrial, municipal, and process applications across Ontario.">
+<title>Fabrication Division — Custom Pump Skids &amp; Process Packages Ontario | RED Systems</title>
+<meta name="description" content="RED Systems Fabrication Division designs, fabricates, and tests custom pump skids, seal support systems, lube-oil packages, and process equipment for industrial and municipal customers across Ontario.">
 <link rel="canonical" href="https://www.redsystems.ca/fabrication.html">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 <style>
-.fab-scope-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1px;background:#ddd;margin:28px 0}
-.fab-scope-item{background:#fff;padding:24px 20px;border-top:3px solid #C8201A}
-.fab-scope-item h3{font-family:'Barlow Condensed',sans-serif;font-size:18px;font-weight:700;text-transform:uppercase;color:#0D0D0D;margin-bottom:8px}
-.fab-scope-item p{font-size:14px;color:#555;line-height:1.6}
-.process-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#ddd;margin:24px 0}
-.process-item{background:#F4F4F2;padding:22px 20px;display:grid;grid-template-columns:40px 1fr;gap:14px;align-items:start}
-.process-num{font-family:'Barlow Condensed',sans-serif;font-size:26px;font-weight:800;color:#C8201A;line-height:1}
-.process-item h4{font-family:'Barlow Condensed',sans-serif;font-size:16px;font-weight:700;text-transform:uppercase;color:#0D0D0D;margin-bottom:5px}
-.process-item p{font-size:13px;color:#555;line-height:1.55}
-.spec-table{width:100%;border-collapse:collapse;margin:24px 0;font-size:14px}
-.spec-table th{background:#1A1A1A;color:#aaa;font-size:11px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;padding:10px 16px;text-align:left}
-.spec-table td{padding:12px 16px;border-bottom:1px solid #ddd;color:#333}
-.spec-table tr:nth-child(even) td{background:#fafafa}
-.spec-table td:first-child{font-weight:600;color:#0D0D0D;width:40%}
-@media(max-width:800px){.fab-scope-grid{grid-template-columns:1fr 1fr}.process-grid{grid-template-columns:1fr}}
-@media(max-width:600px){.fab-scope-grid{grid-template-columns:1fr}}
+.workflow-step{display:flex;gap:20px;align-items:flex-start;padding:24px 0;border-bottom:1px solid var(--border-l)}
+.workflow-step:last-child{border-bottom:none}
+.workflow-num{font-family:'Barlow Condensed',sans-serif;font-size:36px;font-weight:800;color:rgba(200,32,26,0.2);line-height:1;flex-shrink:0;width:56px;text-align:right}
+.workflow-body h4{font-family:'Barlow Condensed',sans-serif;font-size:17px;font-weight:700;text-transform:uppercase;color:var(--text-dark);margin:0 0 6px}
+.workflow-body p{font-size:14px;color:var(--text-mid);line-height:1.65;margin:0}
+.doc-list{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border-l);margin:20px 0}
+.doc-list li{background:var(--white);padding:12px 16px;font-size:13px;color:var(--text-mid);list-style:none;border-left:2px solid var(--red)}
+.fab-split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start;margin:40px 0}
+@media(max-width:800px){.fab-split{grid-template-columns:1fr}.doc-list{grid-template-columns:1fr}.workflow-num{font-size:24px;width:40px}}
 </style>
-</head><body>
-
-<nav>
+</head>
+<body>
+<header class="site-header">
   <a href="index.html" class="nav-logo"><span>RED</span> SYSTEMS</a>
-  <ul class="nav-links">
-    <li class="has-dropdown"><a href="pump-repair.html">Services</a>
-      <div class="nav-dropdown">
-        <span class="dropdown-section">Pump &amp; Mechanical</span>
-        <a href="pump-repair.html">Pump Repair &amp; Rebuilds</a>
-        <a href="pump-distribution.html">Pump Distribution</a>
-        <a href="field-service.html">Field Service</a>
-        <a href="mechanical-services.html">Mechanical Services</a>
-        <span class="dropdown-section">Divisions</span>
-        <a href="fabrication.html">Fabrication Division</a>
-        <a href="controls.html">Controls Division</a>
-      </div>
-    </li>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="pump-repair.html" id="services-trigger">Services &#9660;</a></li>
+    <li><a href="equipment-new-sales.html">Equipment</a></li>
     <li><a href="products.html">Products</a></li>
     <li><a href="industries.html">Industries</a></li>
     <li><a href="service-areas.html">Service Areas</a></li>
@@ -48,201 +32,275 @@
     <li><a href="contact.html">Contact</a></li>
   </ul>
   <a href="request-a-quote.html" class="nav-cta">Request a Quote</a>
-  <button class="nav-toggle" aria-label="Menu">&#9776;</button>
-</nav>
-<div class="breadcrumb">
-  <a href="index.html">Home</a><span class="sep">&rsaquo;</span>
-  <a href="pump-repair.html">Services</a><span class="sep">&rsaquo;</span>
-  <span class="current">Fabrication Division</span>
-</div>
+  <button class="nav-toggle" id="nav-toggle" aria-label="Open menu">&#9776;</button>
+  <div class="sd" id="services-dropdown">
+    <div class="sd-inner">
+      <div class="sd-col">
+        <div class="sd-label">Pump &amp; Mechanical</div>
+        <a href="pump-repair.html">Pump Repair &amp; Rebuilds</a>
+        <a href="centrifugal-pump-repair.html">Centrifugal Pump Repair</a>
+        <a href="mechanical-seal-replacement.html">Mechanical Seal Replacement</a>
+        <a href="laser-alignment.html">Laser Alignment</a>
+        <a href="vibration-analysis.html">Vibration Analysis</a>
+        <a href="emergency-pump-repair.html">Emergency Pump Repair</a>
+      </div>
+      <div class="sd-col">
+        <div class="sd-label">Distribution &amp; Field</div>
+        <a href="equipment-new-sales.html">Equipment &amp; New Sales</a>
+        <a href="field-service.html">Field Service</a>
+        <a href="mechanical-services.html">Mechanical Services</a>
+        <a href="pump-troubleshooting.html">Pump Troubleshooting</a>
+        <a href="pump-rebuild-service.html">Pump Rebuild Service</a>
+      </div>
+      <div class="sd-col">
+        <div class="sd-label">Divisions</div>
+        <a href="fabrication.html">Fabrication Division</a>
+        <a href="controls.html">Controls Division</a>
+        <div class="sd-label" style="margin-top:20px">Quick Links</div>
+        <a href="request-a-quote.html">Request a Quote</a>
+        <a href="contact.html">Contact RED Systems</a>
+      </div>
+    </div>
+  </div>
+</header>
+<div class="breadcrumb"><a href="index.html">Home</a><span class="sep">&rsaquo;</span><span class="current">Fabrication Division</span></div>
 
-<div class="page-hero">
-  <div class="page-hero-inner" style="max-width:760px">
-    <div class="page-eyebrow">RED Systems &mdash; Fabrication Division</div>
-    <h1>Pump Package Fabrication and Engineering</h1>
-    <p class="page-hero-sub">RED Systems designs and fabricates custom pump skids, pump packages, and process equipment assemblies for industrial, municipal, and commercial customers across Ontario. From engineering and design through structural fabrication, piping, equipment mounting, and pre-commissioning — delivered as a complete, ready-to-install package.</p>
-    <div class="hero-btns">
-      <a href="request-a-quote.html" class="btn-primary">Request a Fabrication Quote</a>
-      <a href="contact.html" class="btn-outline-dark">Talk to Engineering</a>
+<!-- HERO — lighter treatment -->
+<div style="background:var(--section-bg);padding:56px 32px;border-bottom:2px solid var(--red)">
+  <div style="max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center">
+    <div>
+      <div class="page-eyebrow" style="color:var(--red)">Fabrication Division</div>
+      <h1 style="font-family:'Barlow Condensed',sans-serif;font-size:44px;font-weight:800;text-transform:uppercase;color:var(--text-dark);line-height:1.1;margin:8px 0 20px">Custom Pump Skids &amp; Engineered Process Packages</h1>
+      <p style="font-size:15px;color:var(--text-mid);line-height:1.75;margin-bottom:28px">RED Systems designs, coordinates, fabricates, assembles, and tests custom fluid-handling and rotating-equipment packages for industrial, municipal, commercial, and process customers across Ontario. Every build comes with a complete documentation package.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <a href="request-a-quote.html" class="btn-primary">Request a Build Quote</a>
+        <a href="contact.html" class="btn-outline-dark">Talk to Engineering</a>
+      </div>
+    </div>
+    <div>
+      <div class="img-placeholder" style="min-height:340px">
+        <div class="img-placeholder-tag">Image — IMG-FAB-001</div>
+        <div class="img-placeholder-icon">🏗️</div>
+        <div class="img-placeholder-label">Fabrication Hero</div>
+        <div class="img-placeholder-desc">Custom pump skid or fluid-handling package in fabrication — duplex pump arrangement, fabricated steel base, piping, valves, and control panel visible. Clean shop, proper PPE.</div>
+      </div>
     </div>
   </div>
 </div>
 
-<div class="page-layout">
-  <div class="page-main">
-
-    <div class="section-label">Overview</div>
-    <h2 class="content-h2">Custom Pump Skids and Package Fabrication</h2>
-    <p class="content-p">The RED Systems Fabrication Division designs and builds custom pump packages and process skids for customers who need more than an off-the-shelf pump. Whether the requirement is a single pump skid with motor, baseplate, coupling, guard, and seal — or a complex multi-pump package with integrated piping, instrumentation, and controls — RED Systems engineers and fabricates the complete assembly.</p>
-    <p class="content-p">Fabrication projects start with engineering. Our team reviews the process requirements, pump selection, pipe sizing, structural loading, and control requirements before steel is cut. The result is a package that is engineered for the application, built to specification, and pre-tested before it leaves the shop.</p>
-
-    <div class="divider"></div>
-
-    <div class="section-label">Fabrication Scope</div>
-    <h2 class="content-h2">What the Fabrication Division Builds</h2>
-    <div class="fab-scope-grid">
-      <div class="fab-scope-item">
-        <h3>Pump Skids</h3>
-        <p>Structural steel skids designed and fabricated to support pump, motor, coupling, guard, and associated equipment. Sized for the load, footprint, and installation requirements of the application.</p>
-      </div>
-      <div class="fab-scope-item">
-        <h3>Booster Pump Packages</h3>
-        <p>Complete booster pump assemblies with pump, motor, baseplate, suction and discharge piping, pressure gauges, isolation valves, pressure relief, and control panel &mdash; ready to connect and commission.</p>
-      </div>
-      <div class="fab-scope-item">
-        <h3>Multi-Pump Packages</h3>
-        <p>Packaged systems with multiple pumps in duty/standby or parallel configurations, integrated on a common skid with shared suction and discharge headers, instrumentation, and controls.</p>
-      </div>
-      <div class="fab-scope-item">
-        <h3>Process Skids</h3>
-        <p>Custom process equipment skids integrating pumps, heat exchangers, filters, chemical dosing equipment, instrumentation, and piping &mdash; engineered and built as a complete, pre-tested assembly.</p>
-      </div>
-      <div class="fab-scope-item">
-        <h3>Transfer and Dosing Packages</h3>
-        <p>Fluid transfer and chemical dosing packages for water treatment, industrial process, and municipal applications &mdash; including pump, tank, piping, valves, flow measurement, and controls integration.</p>
-      </div>
-      <div class="fab-scope-item">
-        <h3>Replacement Package Builds</h3>
-        <p>Replacement packages for aging pump systems &mdash; engineered to match the existing installation footprint, connection points, and performance requirements while improving reliability and serviceability.</p>
-      </div>
-    </div>
-
-    <div class="divider"></div>
-
-    <div class="section-label">Engineering &amp; Design</div>
-    <h2 class="content-h2">Design and Engineering Support</h2>
-    <p class="content-p">Fabrication projects at RED Systems begin with engineering, not estimation. Our team reviews the process data, pump performance requirements, pipe sizing, structural analysis, and control requirements to develop a package design that is fit for purpose before fabrication begins.</p>
-    <div class="what-grid">
-      <div class="what-item"><h4>Pump Selection &amp; Hydraulic Analysis</h4><p>Flow, head, NPSH, efficiency, and operating point analysis to confirm the right pump for the application before the package is designed around it.</p></div>
-      <div class="what-item"><h4>Piping Layout &amp; Design</h4><p>Suction and discharge pipe sizing, valve placement, instrument connection points, and layout optimization for access, maintenance, and code compliance.</p></div>
-      <div class="what-item"><h4>Structural Design</h4><p>Baseplate and skid structural analysis and design to support equipment loads, dynamic forces from rotating equipment, and site lifting and transport requirements.</p></div>
-      <div class="what-item"><h4>P&amp;ID Development</h4><p>Piping and instrumentation diagrams developed to define the process flow, control points, instrumentation, and safety device requirements for the package.</p></div>
-      <div class="what-item"><h4>Controls Specification</h4><p>Electrical and controls requirements defined in coordination with the RED Systems Controls Division &mdash; panel design, VFD selection, instrumentation, and PLC integration where required.</p></div>
-      <div class="what-item"><h4>Documentation Package</h4><p>Fabrication drawings, as-built documentation, equipment data sheets, test records, and O&amp;M information delivered with every fabricated package.</p></div>
-    </div>
-
-    <div class="divider"></div>
-
-    <div class="section-label">Fabrication Process</div>
-    <h2 class="content-h2">How a Fabrication Project Works</h2>
-    <div class="process-grid">
-      <div class="process-item"><div class="process-num">01</div><div><h4>Project Inquiry</h4><p>Submit the process requirements, flow, head, fluid type, installation footprint, connection requirements, and any existing equipment details. The more information provided, the more accurate the initial scope review.</p></div></div>
-      <div class="process-item"><div class="process-num">02</div><div><h4>Engineering Review</h4><p>RED Systems reviews the requirements and develops a conceptual design including pump selection, skid layout, piping configuration, and controls scope. A budget estimate and preliminary schedule are provided.</p></div></div>
-      <div class="process-item"><div class="process-num">03</div><div><h4>Design &amp; Approval</h4><p>Detailed engineering drawings, P&amp;IDs, and equipment specifications are developed and submitted for customer review and approval before fabrication begins.</p></div></div>
-      <div class="process-item"><div class="process-num">04</div><div><h4>Procurement</h4><p>Equipment, materials, valves, instruments, and electrical components are procured to the approved specification and schedule. Long lead items are identified and ordered early.</p></div></div>
-      <div class="process-item"><div class="process-num">05</div><div><h4>Fabrication</h4><p>Structural steel fabrication, piping spooling, equipment mounting, painting, and assembly carried out in our shop under quality control. Customer inspection hold points can be incorporated.</p></div></div>
-      <div class="process-item"><div class="process-num">06</div><div><h4>Pre-Commissioning &amp; Delivery</h4><p>Completed packages are pre-tested, punch-listed, and documented before delivery. Field commissioning support is available for startup and operator familiarization.</p></div></div>
-    </div>
-
-    <div class="divider"></div>
-
-    <div class="section-label">Package Specifications</div>
-    <h2 class="content-h2">What a Standard Pump Package Includes</h2>
-    <table class="spec-table">
-      <thead><tr><th>Component</th><th>Details</th></tr></thead>
-      <tbody>
-        <tr><td>Pump</td><td>Selected for application &mdash; centrifugal, ANSI process, self priming, vertical, submersible, or specialty type</td></tr>
-        <tr><td>Motor</td><td>TEFC or application-specific motor matched to pump frame, HP, voltage, enclosure, and efficiency class</td></tr>
-        <tr><td>Baseplate / Skid</td><td>Fabricated structural steel skid or cast/fabricated baseplate, designed for load and footprint</td></tr>
-        <tr><td>Coupling &amp; Guard</td><td>Flexible coupling sized for torque and speed, with OSHA-compliant coupling guard</td></tr>
-        <tr><td>Mechanical Seal</td><td>Single, double, or cartridge seal selected for fluid, temperature, and pressure requirements</td></tr>
-        <tr><td>Suction Piping</td><td>Suction strainer, isolation valve, eccentric reducer, and pressure gauge</td></tr>
-        <tr><td>Discharge Piping</td><td>Check valve, isolation valve, pressure gauge, and discharge connection</td></tr>
-        <tr><td>Instrumentation</td><td>Pressure gauges, flow indication, level switches, temperature elements as required by process</td></tr>
-        <tr><td>Controls</td><td>Local control panel, VFD, PLC, or SCADA integration through RED Systems Controls Division</td></tr>
-        <tr><td>Documentation</td><td>Fabrication drawings, P&amp;ID, equipment data sheets, test records, O&amp;M manuals</td></tr>
-      </tbody>
-    </table>
-
-    <div class="divider"></div>
-
-    <div class="section-label">Industries</div>
-    <h2 class="content-h2">Applications RED Systems Fabricates For</h2>
-    <div class="industry-pills">
-      <div class="industry-pill">Water &amp; Wastewater Treatment</div>
-      <div class="industry-pill">Municipal Infrastructure</div>
-      <div class="industry-pill">Industrial Manufacturing</div>
-      <div class="industry-pill">Chemical Processing</div>
-      <div class="industry-pill">Food &amp; Beverage</div>
-      <div class="industry-pill">HVAC &amp; Building Systems</div>
-      <div class="industry-pill">Mining &amp; Aggregates</div>
-      <div class="industry-pill">Power &amp; Utilities</div>
-      <div class="industry-pill">Oil &amp; Gas</div>
-      <div class="industry-pill">General Process Industries</div>
-    </div>
-
-    <div class="divider"></div>
-
-    <div class="section-label">Common Questions</div>
-    <h2 class="content-h2">Fabrication &mdash; FAQ</h2>
-    <div class="faq-list">
-      <div class="faq-item"><div class="faq-q">Can you fabricate a replacement for an existing pump package?</div><div class="faq-a">Yes. RED Systems can engineer and fabricate a replacement package matched to the existing footprint, connection points, and performance requirements. Provide photos, drawings, or measurements of the existing package and the process requirements to start the review.</div></div>
-      <div class="faq-item"><div class="faq-q">Do you include controls and electrical in fabricated packages?</div><div class="faq-a">Yes. The RED Systems Controls Division works directly with the Fabrication Division to design and build the control panel, VFD, instrumentation, and electrical components as part of the complete package. Customers receive a fully integrated, tested assembly.</div></div>
-      <div class="faq-item"><div class="faq-q">What information do you need to provide a fabrication quote?</div><div class="faq-a">The most useful starting information is the process fluid, flow rate, head, operating pressure and temperature, installation footprint or space constraints, connection sizes and types, power available, and any relevant standards or code requirements. Conceptual sketches or P&amp;IDs are helpful if available.</div></div>
-      <div class="faq-item"><div class="faq-q">Do you provide field installation and commissioning support?</div><div class="faq-a">Yes. RED Systems can provide field service support for installation, alignment, pre-commissioning checks, and startup. Coordinate field support requirements at the time of the fabrication order.</div></div>
-      <div class="faq-item"><div class="faq-q">Can you fabricate to specific codes and standards?</div><div class="faq-a">Yes. RED Systems fabricates to applicable codes and standards including ASME B31.3 process piping, CSA electrical standards, and customer-specific quality and documentation requirements. Advise code requirements at the start of the project.</div></div>
-    </div>
-
-    <div class="cta-band">
-      <h3>Request a Fabrication Quote</h3>
-      <p>Send RED Systems the process requirements, flow and head data, footprint constraints, fluid details, and any relevant drawings or specifications. Our engineering team will review and respond with a scope and budget estimate.</p>
-      <div class="cta-band-btns">
-        <a href="request-a-quote.html" class="btn-primary">Request a Fabrication Quote</a>
-        <a href="contact.html" class="btn-outline-light">Talk to Engineering</a>
-      </div>
-    </div>
-
-    <div class="divider"></div>
-    <div class="section-label">Related Services</div>
-    <h2 class="content-h2">Connected Capabilities</h2>
-    <ul class="related-list">
-      <li><a href="controls.html">Controls Engineering &amp; Panel Fabrication</a></li>
-      <li><a href="pump-distribution.html">Pump Distribution &amp; Supply</a></li>
-      <li><a href="pump-repair.html">Pump Repair &amp; Rebuilds</a></li>
-      <li><a href="field-service.html">Field Service &amp; Commissioning</a></li>
-      <li><a href="mechanical-services.html">Mechanical Services</a></li>
-    </ul>
+<!-- CAPABILITIES -->
+<div style="background:var(--white);padding:64px 32px">
+  <div style="max-width:1100px;margin:0 auto">
+    <div class="section-label" style="color:var(--red)">Fabrication Capabilities</div>
+    <h2 style="font-family:'Barlow Condensed',sans-serif;font-size:34px;font-weight:800;text-transform:uppercase;color:var(--text-dark);margin-bottom:28px">What RED Systems Fabricates</h2>
+    <div class="fab-capability-grid">
+      <div class="fab-cap">
+  <div>
+    <h4>Custom Pump Skids</h4>
+    <p>Single, duplex, and triplex centrifugal pump packages on fabricated steel baseplates with matched motors, couplings, piping, valves, instruments, and baseplate drip lip.</p>
   </div>
+</div>
+<div class="fab-cap">
+  <div>
+    <h4>Booster Systems</h4>
+    <p>Pressure booster packages for water supply, HVAC, and process service — multi-pump arrangements with jockey pump, controls, pressure tank, and pre-wired panel.</p>
+  </div>
+</div>
+<div class="fab-cap">
+  <div>
+    <h4>Chemical Dosing Skids</h4>
+    <p>Metering pump packages for chemical injection and dosing — pump, day tank, level instrumentation, secondary containment, and dosing controls.</p>
+  </div>
+</div>
+<div class="fab-cap">
+  <div>
+    <h4>Seal Support Skids</h4>
+    <p>API flush plan support packages — barrier fluid reservoir, heat exchanger, instrumentation, valves, and tubing on a common base with documentation.</p>
+  </div>
+</div>
+<div class="fab-cap">
+  <div>
+    <h4>Lube-Oil &amp; Cooling Systems</h4>
+    <p>Lube-oil conditioning and cooling packages for rotating equipment — pump, filter, cooler, pressure regulation, and instrumentation.</p>
+  </div>
+</div>
+<div class="fab-cap">
+  <div>
+    <h4>Process Pump Packages</h4>
+    <p>Engineered process pump packages for ANSI and API service — pump, motor, mechanical seal, coupling, guard, base, and instrumentation specified for the application.</p>
+  </div>
+</div>
+<div class="fab-cap">
+  <div>
+    <h4>Piping Manifolds</h4>
+    <p>Fabricated carbon-steel and stainless-steel piping manifolds, headers, and sub-assemblies for pump stations and process equipment.</p>
+  </div>
+</div>
+<div class="fab-cap">
+  <div>
+    <h4>Valve &amp; Instrument Assemblies</h4>
+    <p>Pre-assembled valve trains, instrument stands, and connection assemblies for integration into process and utility piping systems.</p>
+  </div>
+</div>
+<div class="fab-cap">
+  <div>
+    <h4>Custom Baseplates &amp; Guards</h4>
+    <p>Fabricated pump-and-motor baseplates, coupling guards, and belt guards to customer drawing or engineered to OEM and safety standards.</p>
+  </div>
+</div>
+<div class="fab-cap">
+  <div>
+    <h4>Retrofit &amp; Refurbishment</h4>
+    <p>Replacement baseplates, piping upgrades, seal support retrofits, and package modifications on existing customer equipment.</p>
+  </div>
+</div>
+<div class="fab-cap">
+  <div>
+    <h4>Controls Integration</h4>
+    <p>VFD and MCC panels, PLC/HMI integration, and field instrumentation specified, built, and wired by the RED Systems Controls Division as part of the fabricated package.</p>
+  </div>
+</div>
+<div class="fab-cap">
+  <div>
+    <h4>Testing &amp; Documentation</h4>
+    <p>Factory functional testing, photography, and tag recording before delivery. Full documentation package with every build.</p>
+  </div>
+</div>
 
-  <div class="page-sidebar">
-    <div class="sidebar-contact">
-      <h4>Request Fabrication Quote</h4>
-      <p>Call or email RED Systems with your process requirements, footprint, and project details.</p>
-      <a href="tel:2893273242" class="sidebar-phone">(289) 327-3242</a>
-      <a href="request-a-quote.html" class="btn-sidebar">Request a Quote</a>
-      <a href="mailto:sales@redsystems.ca" class="btn-sidebar-out">Email Engineering</a>
     </div>
-    <div class="sidebar-card">
-      <h4>What to Include</h4>
-      <ul class="simple-list">
-        <li><span class="dash">&mdash;</span><span>Process fluid and temperature</span></li>
-        <li><span class="dash">&mdash;</span><span>Flow rate and total head</span></li>
-        <li><span class="dash">&mdash;</span><span>Installation footprint / constraints</span></li>
-        <li><span class="dash">&mdash;</span><span>Connection sizes and types</span></li>
-        <li><span class="dash">&mdash;</span><span>Power available (voltage, phase)</span></li>
-        <li><span class="dash">&mdash;</span><span>Code or standard requirements</span></li>
-        <li><span class="dash">&mdash;</span><span>Existing drawings or P&amp;IDs if available</span></li>
-      </ul>
+  </div>
+</div>
+
+<!-- WORKFLOW -->
+<div style="background:var(--section-bg);padding:64px 32px">
+  <div style="max-width:900px;margin:0 auto">
+    <div class="fab-split">
+      <div>
+        <div class="section-label" style="color:var(--red)">Build Process</div>
+        <h2 style="font-family:'Barlow Condensed',sans-serif;font-size:34px;font-weight:800;text-transform:uppercase;color:var(--text-dark);margin-bottom:20px">From Specification to Startup</h2>
+        <p style="font-size:14px;color:var(--text-mid);line-height:1.75">Every RED Systems fabrication project follows a structured process from application review through delivery and startup. Customer drawing approval is obtained before fabrication begins. Testing and documentation are completed before the package ships.</p>
+        <div style="margin-top:28px">
+          <div class="img-placeholder" style="min-height:220px">
+            <div class="img-placeholder-tag">Image — IMG-FAB-002</div>
+            <div class="img-placeholder-icon">📐</div>
+            <div class="img-placeholder-label">Engineering Drawings</div>
+            <div class="img-placeholder-desc">GA drawing or 3D model of a pump skid package — sanitized, no confidential customer data. Clean drawing-office or desk setting.</div>
+          </div>
+        </div>
+      </div>
+      <div style="padding-top:8px">
+        <div class="workflow-step">
+  <div class="workflow-num">01</div>
+  <div class="workflow-body">
+    <h4>Application Review</h4>
+    <p>Review of process conditions, flow, head, fluid properties, temperature, pressure, duty cycle, site conditions, and customer specifications before equipment selection begins.</p>
+  </div>
+</div>
+<div class="workflow-step">
+  <div class="workflow-num">02</div>
+  <div class="workflow-body">
+    <h4>Equipment Selection</h4>
+    <p>Pump, motor, seal, instrumentation, and component selection based on application requirements. Vendor quotations and lead times confirmed before proceeding.</p>
+  </div>
+</div>
+<div class="workflow-step">
+  <div class="workflow-num">03</div>
+  <div class="workflow-body">
+    <h4>Layout &amp; Design</h4>
+    <p>General arrangement drawing produced showing overall dimensions, connection locations, component placement, and access requirements. P&amp;ID developed where required.</p>
+  </div>
+</div>
+<div class="workflow-step">
+  <div class="workflow-num">04</div>
+  <div class="workflow-body">
+    <h4>Customer Drawing Review</h4>
+    <p>GA drawing and P&amp;ID submitted to customer for review and approval before fabrication begins. Comments incorporated and re-issued for approval.</p>
+  </div>
+</div>
+<div class="workflow-step">
+  <div class="workflow-num">05</div>
+  <div class="workflow-body">
+    <h4>Fabrication &amp; Assembly</h4>
+    <p>Baseplate and structural fabrication, equipment mounting, piping fabrication and installation, component assembly, and bolted connections completed to drawing.</p>
+  </div>
+</div>
+<div class="workflow-step">
+  <div class="workflow-num">06</div>
+  <div class="workflow-body">
+    <h4>Controls Integration</h4>
+    <p>VFD panel, control panel, field wiring, instrumentation installation, and terminations completed. Loop checks performed before functional testing.</p>
+  </div>
+</div>
+<div class="workflow-step">
+  <div class="workflow-num">07</div>
+  <div class="workflow-body">
+    <h4>Inspection &amp; Testing</h4>
+    <p>Dimensional check against GA drawing. Functional test of pumps, controls, instrumentation, and interlocks. Any deficiencies corrected before sign-off.</p>
+  </div>
+</div>
+<div class="workflow-step">
+  <div class="workflow-num">08</div>
+  <div class="workflow-body">
+    <h4>Photography &amp; Tagging</h4>
+    <p>Equipment nameplate data recorded, serial numbers logged, and photographs taken of the completed package from multiple angles before shipment.</p>
+  </div>
+</div>
+<div class="workflow-step">
+  <div class="workflow-num">09</div>
+  <div class="workflow-body">
+    <h4>Documentation Package</h4>
+    <p>Complete submittal documentation assembled and issued to customer before or with delivery.</p>
+  </div>
+</div>
+<div class="workflow-step">
+  <div class="workflow-num">10</div>
+  <div class="workflow-body">
+    <h4>Delivery &amp; Startup Support</h4>
+    <p>Delivery coordinated with customer schedule. Field startup support and commissioning assistance available at customer site.</p>
+  </div>
+</div>
+
+      </div>
     </div>
-    <div class="sidebar-card">
-      <h4>Fabrication Capabilities</h4>
-      <ul class="city-links">
-        <li><a href="fabrication.html">Pump Skid Design</a></li>
-        <li><a href="fabrication.html">Booster Pump Packages</a></li>
-        <li><a href="fabrication.html">Multi-Pump Packages</a></li>
-        <li><a href="fabrication.html">Process Skids</a></li>
-        <li><a href="fabrication.html">Transfer &amp; Dosing Packages</a></li>
-        <li><a href="fabrication.html">Replacement Package Builds</a></li>
-      </ul>
+  </div>
+</div>
+
+<!-- DOCUMENTATION -->
+<div style="background:var(--white);padding:64px 32px">
+  <div style="max-width:1100px;margin:0 auto">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start">
+      <div>
+        <div class="section-label" style="color:var(--red)">Documentation</div>
+        <h2 style="font-family:'Barlow Condensed',sans-serif;font-size:34px;font-weight:800;text-transform:uppercase;color:var(--text-dark);margin-bottom:16px">Documentation Package</h2>
+        <p style="font-size:14px;color:var(--text-mid);line-height:1.75;margin-bottom:20px">Every fabricated package from RED Systems includes a submittal documentation package. The scope of documentation varies by project — confirm required submittals at the start of the project.</p>
+        <ul class="doc-list">
+          <li>General arrangement (GA) drawing</li><li>P&amp;ID (piping and instrumentation diagram) where applicable</li><li>Equipment data sheets</li><li>Component manuals and installation instructions</li><li>Bill of materials (BOM)</li><li>Wiring diagrams and panel drawings</li><li>Instrument list and calibration records</li><li>Factory test records</li><li>Serial number register</li><li>Installation and startup requirements</li><li>Operation and maintenance (O&amp;M) package</li>
+        </ul>
+      </div>
+      <div>
+        <div class="section-label" style="color:var(--red)">Testing</div>
+        <h2 style="font-family:'Barlow Condensed',sans-serif;font-size:34px;font-weight:800;text-transform:uppercase;color:var(--text-dark);margin-bottom:16px">Factory Testing</h2>
+        <p style="font-size:14px;color:var(--text-mid);line-height:1.75;margin-bottom:20px">Fabricated packages are dimensionally checked against the approved GA drawing and functionally tested before shipment. Test records are included in the documentation package.</p>
+        <div class="img-placeholder" style="min-height:220px">
+          <div class="img-placeholder-tag">Image — IMG-FAB-003</div>
+          <div class="img-placeholder-icon">✅</div>
+          <div class="img-placeholder-label">Factory Testing</div>
+          <div class="img-placeholder-desc">Completed skid in clean test area — pressure gauges, temporary test piping, technician inspecting. Believable shop setting with proper PPE.</div>
+        </div>
+      </div>
     </div>
-    <div class="sidebar-card">
-      <h4>Related Divisions</h4>
-      <ul class="city-links">
-        <li><a href="controls.html">Controls &amp; Panel Division</a></li>
-        <li><a href="pump-repair.html">Pump &amp; Mechanical Services</a></li>
-        <li><a href="about.html">About RED Systems</a></li>
-      </ul>
-    </div>
+  </div>
+</div>
+
+<!-- CTA -->
+<div class="cta-band cta-red">
+  <div>
+    <h2>Start a Fabrication Enquiry</h2>
+    <p>Provide RED Systems with the application details, flow and pressure requirements, fluid data, site constraints, and any existing drawings or specifications. We will review the scope and respond with questions or a preliminary proposal.</p>
+  </div>
+  <div style="display:flex;gap:12px;flex-wrap:wrap">
+    <a href="request-a-quote.html" class="btn-white">Request a Build Quote</a>
+    <a href="contact.html" class="btn-outline" style="color:white;border-color:rgba(255,255,255,0.5)">Contact RED Systems</a>
   </div>
 </div>
 
@@ -258,37 +316,23 @@
         <span style="font-size:12px;color:#444">1180 Britannia Rd E, Mississauga, ON L4W 1C8</span>
       </div>
     </div>
-    <div class="footer-col">
-      <h4>Services</h4>
-      <ul class="footer-links">
-        <li><a href="pump-repair.html">Pump Repair</a></li>
-        <li><a href="pump-distribution.html">Pump Distribution</a></li>
-        <li><a href="field-service.html">Field Service</a></li>
-        <li><a href="mechanical-services.html">Mechanical Services</a></li>
-        <li><a href="fabrication.html">Fabrication Division</a></li>
-        <li><a href="controls.html">Controls Division</a></li>
-      </ul>
-    </div>
-    <div class="footer-col">
-      <h4>Company</h4>
-      <ul class="footer-links">
-        <li><a href="about.html">About RED Systems</a></li>
-        <li><a href="service-areas.html">Service Areas</a></li>
-        <li><a href="industries.html">Industries</a></li>
-        <li><a href="products.html">Products</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </div>
-    <div class="footer-col">
-      <h4>Get Support</h4>
-      <ul class="footer-links">
-        <li><a href="request-a-quote.html">Request a Quote</a></li>
-        <li><a href="pump-repair-mississauga.html">Mississauga</a></li>
-        <li><a href="pump-repair-toronto.html">Toronto</a></li>
-        <li><a href="pump-repair-hamilton.html">Hamilton</a></li>
-        <li><a href="privacy-policy.html">Privacy Policy</a></li>
-      </ul>
-    </div>
+    <div class="footer-col"><h4>Fabrication</h4><ul class="footer-links">
+      <li><a href="fabrication.html">Fabrication Division</a></li>
+      <li><a href="controls.html">Controls Division</a></li>
+      <li><a href="request-a-quote.html">Request a Build Quote</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Services</h4><ul class="footer-links">
+      <li><a href="pump-repair.html">Pump Repair</a></li>
+      <li><a href="equipment-new-sales.html">Equipment Sales</a></li>
+      <li><a href="field-service.html">Field Service</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Get Support</h4><ul class="footer-links">
+      <li><a href="request-a-quote.html">Request a Quote</a></li>
+      <li><a href="service-areas.html">Service Areas</a></li>
+      <li><a href="about.html">About RED Systems</a></li>
+      <li><a href="privacy-policy.html">Privacy Policy</a></li>
+    </ul></div>
   </div>
   <div class="footer-bottom">
     <div class="footer-copy">&copy; 2026 RED Systems &mdash; 1180 Britannia Rd E, Mississauga, ON L4W 1C8 &mdash; <a href="tel:2893273242" style="color:#444;text-decoration:none">(289) 327-3242</a></div>
@@ -297,4 +341,5 @@
 </footer>
 <a href="request-a-quote.html" class="mobile-sticky-cta">Request Service</a>
 <script src="js/main.js"></script>
-</body></html>
+</body>
+</html>

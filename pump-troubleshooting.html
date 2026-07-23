@@ -17,30 +17,51 @@
 }
 </script>
 </head><body>
-<nav>
+<header class="site-header">
   <a href="index.html" class="nav-logo"><span>RED</span> SYSTEMS</a>
-  <ul class="nav-links">
-    <li class="has-dropdown"><a href="pump-repair.html" class="active">Services</a>
-      <div class="nav-dropdown">
-        <span class="dropdown-section">Pump &amp; Mechanical</span>
-        <a href="pump-repair.html">Pump Repair &amp; Rebuilds</a>
-        <a href="pump-distribution.html">Pump Distribution</a>
-        <a href="field-service.html">Field Service</a>
-        <a href="mechanical-services.html">Mechanical Services</a>
-        <span class="dropdown-section">Divisions</span>
-        <a href="fabrication.html">Fabrication Division</a>
-        <a href="controls.html">Controls Division</a>
-      </div>
-    </li>
+
+  <ul class="nav-links" id="nav-links">
+    <li><a href="pump-repair.html" id="services-trigger">Services &#9660;</a></li>
     <li><a href="products.html">Products</a></li>
     <li><a href="industries.html">Industries</a></li>
     <li><a href="service-areas.html">Service Areas</a></li>
     <li><a href="about.html">About</a></li>
     <li><a href="contact.html">Contact</a></li>
   </ul>
+
   <a href="request-a-quote.html" class="nav-cta">Request a Quote</a>
-  <button class="nav-toggle" aria-label="Menu">&#9776;</button>
-</nav>
+  <button class="nav-toggle" id="nav-toggle" aria-label="Open menu">&#9776;</button>
+
+  <div class="sd" id="services-dropdown">
+    <div class="sd-inner">
+      <div class="sd-col">
+        <div class="sd-label">Pump &amp; Mechanical</div>
+        <a href="pump-repair.html">Pump Repair &amp; Rebuilds</a>
+        <a href="centrifugal-pump-repair.html">Centrifugal Pump Repair</a>
+        <a href="mechanical-seal-replacement.html">Mechanical Seal Replacement</a>
+        <a href="laser-alignment.html">Laser Alignment</a>
+        <a href="vibration-analysis.html">Vibration Analysis</a>
+        <a href="emergency-pump-repair.html">Emergency Pump Repair</a>
+      </div>
+      <div class="sd-col">
+        <div class="sd-label">Distribution &amp; Field</div>
+        <a href="equipment-new-sales.html">Equipment &amp; New Sales</a>
+        <a href="field-service.html">Field Service</a>
+        <a href="mechanical-services.html">Mechanical Services</a>
+        <a href="pump-troubleshooting.html">Pump Troubleshooting</a>
+        <a href="pump-rebuild-service.html">Pump Rebuild Service</a>
+      </div>
+      <div class="sd-col">
+        <div class="sd-label">Divisions</div>
+        <a href="fabrication.html">Fabrication Division</a>
+        <a href="controls.html">Controls Division</a>
+        <div class="sd-label" style="margin-top:20px">Quick Links</div>
+        <a href="request-a-quote.html">Request a Quote</a>
+        <a href="contact.html">Contact RED Systems</a>
+      </div>
+    </div>
+  </div>
+</header>
 <div class="breadcrumb">
   <a href="index.html">Home</a><span class="sep">&rsaquo;</span>
   <a href="pump-repair.html">Services &amp; Repairs</a><span class="sep">&rsaquo;</span>
@@ -158,27 +179,37 @@
         <span style="font-size:12px;color:#444">1180 Britannia Rd E, Mississauga, ON L4W 1C8</span>
       </div>
     </div>
-    <div class="footer-col"><h4>Services</h4><ul class="footer-links">
-      <li><a href="pump-repair.html">Pump Repair</a></li>
-      <li><a href="pump-distribution.html">Pump Distribution</a></li>
-      <li><a href="field-service.html">Field Service</a></li>
-      <li><a href="mechanical-services.html">Mechanical Services</a></li>
-      <li><a href="fabrication.html">Fabrication Division</a></li>
-      <li><a href="controls.html">Controls Division</a></li>
-    </ul></div>
-    <div class="footer-col"><h4>Company</h4><ul class="footer-links">
-      <li><a href="about.html">About RED Systems</a></li>
-      <li><a href="service-areas.html">Service Areas</a></li>
-      <li><a href="industries.html">Industries</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul></div>
-    <div class="footer-col"><h4>Get Support</h4><ul class="footer-links">
-      <li><a href="request-a-quote.html">Request a Quote</a></li>
-      <li><a href="pump-repair-mississauga.html">Mississauga</a></li>
-      <li><a href="pump-repair-toronto.html">Toronto</a></li>
-      <li><a href="pump-repair-hamilton.html">Hamilton</a></li>
-      <li><a href="privacy-policy.html">Privacy Policy</a></li>
-    </ul></div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul class="footer-links">
+        <li><a href="pump-repair.html">Pump Repair</a></li>
+        <li><a href="equipment-new-sales.html">Equipment &amp; New Sales</a></li>
+        <li><a href="field-service.html">Field Service</a></li>
+        <li><a href="mechanical-services.html">Mechanical Services</a></li>
+        <li><a href="fabrication.html">Fabrication Division</a></li>
+        <li><a href="controls.html">Controls Division</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul class="footer-links">
+        <li><a href="about.html">About RED Systems</a></li>
+        <li><a href="service-areas.html">Service Areas</a></li>
+        <li><a href="industries.html">Industries</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Get Support</h4>
+      <ul class="footer-links">
+        <li><a href="request-a-quote.html">Request a Quote</a></li>
+        <li><a href="pump-repair-mississauga.html">Mississauga</a></li>
+        <li><a href="pump-repair-toronto.html">Toronto</a></li>
+        <li><a href="pump-repair-hamilton.html">Hamilton</a></li>
+        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+      </ul>
+    </div>
   </div>
   <div class="footer-bottom">
     <div class="footer-copy">&copy; 2026 RED Systems &mdash; 1180 Britannia Rd E, Mississauga, ON L4W 1C8 &mdash; <a href="tel:2893273242" style="color:#444;text-decoration:none">(289) 327-3242</a></div>
